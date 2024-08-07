@@ -28,5 +28,16 @@ questions to ask the client:
 
 // - what kind of security measure do you want in the app? deny 2FA. just email and pass should be enough.
 
+helpful links:
+
+https://react.dev/learn/tutorial-tic-tac-toe
+
+https://react.dev/reference/react/hooks
+
+https://www.youtube.com/watch?v=zb3Qk8SG5Ms&list=PL4cUxeGkcC9jsz4LDYc6kv3ymONOKxwBU
+
+npmjs.com/package/mysql
+
 meeting time - 1h 40m
 attendee - everyone present.
+
