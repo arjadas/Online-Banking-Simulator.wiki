@@ -25,4 +25,8 @@ questions to ask the client:
 - need any graphics for the product?
 - same name or need a new name?
 - what do you prioritise in this application? visual aesthetics or features?
+
 // - what kind of security measure do you want in the app? deny 2FA. just email and pass should be enough.
+
+meeting time - 1h 40m
+attendee - everyone present.
