@@ -1,1 +1,3 @@
-processes
+Team Structure
+
+Team Internal Communications
