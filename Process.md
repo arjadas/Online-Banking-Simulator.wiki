@@ -1,3 +1,3 @@
-Team Structure
+### Team Structure
 
-Team Internal Communications
+### Team Internal Communications
