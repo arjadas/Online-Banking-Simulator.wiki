@@ -1,7 +1,7 @@
-# * Team Structure
+* # Team Structure
 
-# * Team Internal Communcation
+* # Team Internal Communcation
 
-# * Communication with Client
+* # Communication with Client
 
-# * Tools
+* # Tools
