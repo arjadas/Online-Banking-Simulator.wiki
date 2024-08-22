@@ -85,11 +85,29 @@ Everyone is supposed to finish the task by Saturday.
 | Name | What have you completed since the last stand-up| What do you plan to do until the next stand-up | Is there anything blocking you? |
 |------------|------------|---------------|---------------|
 | Aden |  |  |  |
-| Arja | Fidn youtube tutorials about the possible tech stack we'll use | Finalise the tech stack, push an initial commit to github | other subject's assignments |
+| Arja | Find youtube tutorials about the possible tech stack we'll use | Finalise the tech stack, push an initial commit to GitHub | other subject's assignments |
 | Fahim |  |  |  |
 | Razeen |  | |  |
 | Tharathep |  |  |  |
 
 ### 17-08-2024
+
+| Name | What have you completed since the last stand-up| What do you plan to do until the next stand-up | Is there anything blocking you? |
+|------------|------------|---------------|---------------|
+| Aden |  |  |  |
+| Arja |  |  |  |
+| Fahim |  |  |  |
+| Razeen |  | |  |
+| Tharathep |  |  |  |
+
+### 24-08-2024
+
+| Name | What have you completed since the last stand-up| What do you plan to do until the next stand-up | Is there anything blocking you? |
+|------------|------------|---------------|---------------|
+| Aden |  |  |  |
+| Arja |  |  |  |
+| Fahim |  |  |  |
+| Razeen |  | |  |
+| Tharathep |  |  |  |
 
 # Mentor Meetings
