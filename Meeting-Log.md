@@ -4,6 +4,9 @@
 
 ## 07-08-2024
 
+meeting time - 1h 40m
+attendee - everyone.
+
 ask tutor on what tech stack is preferred to use.
 
 techs currently in mind:
@@ -43,7 +46,37 @@ https://www.youtube.com/watch?v=zb3Qk8SG5Ms&list=PL4cUxeGkcC9jsz4LDYc6kv3ymONOKx
 
 npmjs.com/package/mysql
 
-meeting time - 1h 40m attendee - everyone present.
+## 18-08-2024
+
+meeting time - 50m
+attendee - Aden, Arja, Tharathep.
+
+Task distribution and Brainstorming.
+
+User stories - assigned to Tharathep.
+
+Personas - assigned to Aden and Fahim.
+
+GitWiki - assigned to Arja and Razeen.
+
+## 21-08-2024
+
+meeting time - 2h 10m
+attendee - everyone.
+
+reviewing User stories and Personas.
+
+Brainstorming for UI and Motivational models.
+
+Sketching and further UI ideas assigned to Razeen and Fahim.
+
+Creating Motivational model assigned to Arja.
+
+Creating Use cases assigned to Tharatep.
+
+Architecture Design, Aden will start working on it.
+
+Everyone is supposed to finish the task by Saturday.
 
 # Stand-Ups
 
