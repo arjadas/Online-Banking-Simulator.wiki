@@ -24,13 +24,14 @@ implement recaptcha for preventing ddos attacks.
 
 questions to ask the client:
 
-what do you want the product to be like? web-app?
-what components/features they want in the web app?
-how do you want the web-app to look like? ask for colour scheme? like position of the components.
-need any graphics for the product?
-same name or need a new name?
-what do you prioritise in this application? visual aesthetics or features?
+- what do you want the product to be like? web-app?
+- what components/features they want in the web app?
+- how do you want the web-app to look like? ask for colour scheme? like position of the components.
+- need any graphics for the product?
+- same name or need a new name?
+- what do you prioritise in this application? visual aesthetics or features?
 // - what kind of security measure do you want in the app? deny 2FA. just email and pass should be enough.
+2FA is not related to banking and we want to focus on teaching banking instead of security measures, also this might be confusing to elderly people.
 
 helpful links:
 
