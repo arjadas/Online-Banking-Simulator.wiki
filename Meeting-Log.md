@@ -2,7 +2,7 @@
 
 # Team Meetings
 
-## 07-08-2024
+### 07-08-2024
 
 meeting time - 1h 40m
 attendee - everyone.
@@ -46,7 +46,7 @@ https://www.youtube.com/watch?v=zb3Qk8SG5Ms&list=PL4cUxeGkcC9jsz4LDYc6kv3ymONOKx
 
 npmjs.com/package/mysql
 
-## 18-08-2024
+### 18-08-2024
 
 meeting time - 50m
 attendee - Aden, Arja, Tharathep.
@@ -59,7 +59,7 @@ Personas - assigned to Aden and Fahim.
 
 GitWiki - assigned to Arja and Razeen.
 
-## 21-08-2024
+### 21-08-2024
 
 meeting time - 2h 10m
 attendee - everyone.
@@ -79,5 +79,17 @@ Architecture Design, Aden will start working on it.
 Everyone is supposed to finish the task by Saturday.
 
 # Stand-Ups
+
+### 10-08-2024
+
+| Name | What have you completed since the last stand-up| What do you plan to do until the next stand-up | Is there anything blocking you? |
+|------------|------------|---------------|---------------|
+| Aden |  |  |  |
+| Arja | Fidn youtube tutorials about the possible tech stack we'll use | Finalise the tech stack, push an initial commit to github | other subject's assignments |
+| Fahim |  |  |  |
+| Razeen |  | |  |
+| Tharathep |  |  |  |
+
+### 17-08-2024
 
 # Mentor Meetings
