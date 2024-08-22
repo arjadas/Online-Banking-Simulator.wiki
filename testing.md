@@ -1,3 +1,7 @@
-| . | col1 | col2 | col3 |
-| . | what have you done | what are you planning to do | any blockers |
-| Arja | I have done A | I will do B | Very busy |
+| Language   | Popularity | Year Released |
+|------------|------------|---------------|
+| Python     | High       | 1991          |
+| JavaScript | High       | 1995          |
+| Java       | High       | 1995          |
+| C++        | Medium     | 1985          |
+| Ruby       | Medium     | 1995          |
