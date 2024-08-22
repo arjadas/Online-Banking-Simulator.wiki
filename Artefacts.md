@@ -4,34 +4,33 @@
 
 # Requirements
 
-## User Story
+# User Story
 
-User Stories:
 As a student in the online banking class, I want to be able to:
-1. Create my own account with name, email, and password.
-2. Login and logout with simple steps (email and password).
-3. Navigate the application with ease.
-4. Generate and view my account details, including my unique BSB, account number, PayID, current balance, upcoming bills, incoming and outgoing transaction details, bank statement, and proof of account.
-5. Make and schedule transactions.
-6. Create and edit recurring payments.
-7. Access the app via multiple devices (mobile, tablet or computer)
-8. Customize the font in my personal account for ease of use
-9. Save other's account information (BSB, account number, and PayID) for future transactions recurrence.
-10. Get notifications for transactions, and upcoming bills.
-11. Create, edit, and view default transactions in my account.
-12. Receive important updates in a separate notification window.
+- Create my own account with name, email, and password.
+- Login and logout with simple steps (email and password).
+- Navigate the application with ease.
+- Generate and view my account details, including my unique BSB, account number, PayID, current balance, upcoming bills, incoming and outgoing transaction details, bank statement, and proof of account.
+- Make and schedule transactions.
+- Create and edit recurring payments.
+- Access the app via multiple devices (mobile, tablet or computer)
+- Customize the font in my personal account for ease of use
+- Save other's account information (BSB, account number, and PayID) for future transactions recurrence.
+- Get notifications for transactions, and upcoming bills.
+- Create, edit, and view default transactions in my account.
+- Receive important updates in a separate notification window.
 
 As an admin/teacher of the online banking class, I want to be able to:
-1. Manage my students accounts which includes:
-  i. Correct transactions, incase of a mistake.
-  ii. Adjust bank balance, account details and interest rates.
-  iii. Create, edit, and view default transactions.
-  iv. Edit student account’s name.
-  v. Reset student account’s password.
-  vi. Delete student’s account.
-  vii. View all currently active accounts.
-2. Send message/announcements to student’s accounts
-3. Able to operate as a student account.
+- Manage my students accounts which includes:
+  - Correct transactions, incase of a mistake.
+  - Adjust bank balance, account details and interest rates.
+  - Create, edit, and view default transactions.
+  - Edit student account’s name.
+  - Reset student account’s password.
+  - Delete student’s account.
+  - View all currently active accounts.
+- Send message/announcements to student’s accounts
+- Able to operate as a student account.
 
 # Motivational Model
 
