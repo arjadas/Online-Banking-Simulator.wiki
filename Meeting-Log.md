@@ -3,6 +3,7 @@
 # Team Meetings
 
 ## 07-08-2024
+
 ask tutor on what tech stack is preferred to use.
 
 techs currently in mind:
