@@ -34,7 +34,11 @@ As an admin/teacher of the online banking class, I want to be able to:
 
 # Motivational Model
 
-# Persona
+# Personas
+
+![](images/GladysDsouza.png)
+![](images/JohnnyMarlow.png)
+![](images/ArthurJohnson.png)
 
 # Design
 
