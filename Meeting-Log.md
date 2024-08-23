@@ -100,12 +100,12 @@ Everyone is supposed to finish the task by Saturday.
 | Razeen |  | |  |
 | Tharathep |  |  |  |
 
-### 24-08-2024
+### 23-08-2024
 
 | Name | What have you completed since the last stand-up| What do you plan to do until the next stand-up | Is there anything blocking you? |
 |------------|------------|---------------|---------------|
 | Aden |  |  |  |
-| Arja |  |  |  |
+| Arja | Organised Team meetings for brainstorming and reviewing, assigned tasks to everyone, updated gitwiki, started working on the motivational model, | finish the motivational model; and according to our sprint, we should be finishing all the artefacts by week 6. | workload from other subjects, and mainly three assignments being released for my other subjects. |
 | Fahim |  |  |  |
 | Razeen |  | |  |
 | Tharathep |  |  |  |
