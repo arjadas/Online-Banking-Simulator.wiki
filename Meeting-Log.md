@@ -84,7 +84,7 @@ Everyone is supposed to finish the task by Saturday.
 
 | Name | What have you completed since the last stand-up| What do you plan to do until the next stand-up | Is there anything blocking you? |
 |------------|------------|---------------|---------------|
-| Aden |  |  |  |
+| Aden | | Work with group to look into frameworks we will probably use | Other demands from university and personal life |
 | Arja | Find youtube tutorials about the possible tech stack we'll use | Finalise the tech stack, push an initial commit to GitHub | other subject's assignments |
 | Fahim |  |  |  |
 | Razeen |  | |  |
@@ -94,7 +94,7 @@ Everyone is supposed to finish the task by Saturday.
 
 | Name | What have you completed since the last stand-up| What do you plan to do until the next stand-up | Is there anything blocking you? |
 |------------|------------|---------------|---------------|
-| Aden |  |  |  |
+| Aden | Watched tutorials on React and NodeJS  | Personas on Xtensio | Other demands from university and personal life |
 | Arja |  |  |  |
 | Fahim |  |  |  |
 | Razeen |  | |  |
@@ -104,7 +104,7 @@ Everyone is supposed to finish the task by Saturday.
 
 | Name | What have you completed since the last stand-up| What do you plan to do until the next stand-up | Is there anything blocking you? |
 |------------|------------|---------------|---------------|
-| Aden |  |  |  |
+| Aden | Completed personas of example client and client customers | Complete architectural diagram | Other demands from university and personal life |
 | Arja | Organised Team meetings for brainstorming and reviewing, assigned tasks to everyone, updated gitwiki, started working on the motivational model, | finish the motivational model; and according to our sprint, we should be finishing all the artefacts by week 6. | workload from other subjects, and mainly three assignments being released for my other subjects. |
 | Fahim |  |  |  |
 | Razeen |  | |  |
