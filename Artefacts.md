@@ -1,6 +1,6 @@
 # Project Overview
 
-# Project Background
+# Team Details
 
 # Requirements
 
