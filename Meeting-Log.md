@@ -86,7 +86,7 @@ Everyone is supposed to finish the task by Saturday.
 |------------|------------|---------------|---------------|
 | Aden | | Work with group to look into frameworks we will probably use | Other demands from university and personal life |
 | Arja | Find youtube tutorials about the possible tech stack we'll use | Finalise the tech stack, push an initial commit to GitHub | other subject's assignments |
-| Fahim |  |  |  |
+| Fahim | Learn HTML by watching youtube crash course |  Work with teammates to decide on what frameworks we are going to use and learn CSS | Assignments from different subjects |
 | Razeen |  | |  |
 | Tharathep |  |  |  |
 
@@ -96,7 +96,7 @@ Everyone is supposed to finish the task by Saturday.
 |------------|------------|---------------|---------------|
 | Aden | Watched tutorials on React and NodeJS  | Personas on Xtensio | Other demands from university and personal life |
 | Arja |  |  |  |
-| Fahim |  |  |  |
+| Fahim | Learn CSS by watching youtube crash course | Personas in Xtensio and learn React | Assignments from different subjects |
 | Razeen |  | |  |
 | Tharathep |  |  |  |
 
@@ -106,7 +106,7 @@ Everyone is supposed to finish the task by Saturday.
 |------------|------------|---------------|---------------|
 | Aden | Completed personas of example client and client customers | Complete architectural diagram | Other demands from university and personal life |
 | Arja | Organised Team meetings for brainstorming and reviewing, assigned tasks to everyone, updated gitwiki, started working on the motivational model, | finish the motivational model; and according to our sprint, we should be finishing all the artefacts by week 6. | workload from other subjects, and mainly three assignments being released for my other subjects. |
-| Fahim |  |  |  |
+| Fahim | Finished personas and learning React using YouTube crash course | Complete UI sketches and diagram | Assignments and MST from different subjects |
 | Razeen |  | |  |
 | Tharathep |  |  |  |
 
