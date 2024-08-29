@@ -94,8 +94,8 @@ Meeting Summary - Project Update
 **Key Points Discussed:**
 
 - UI Design:
- - Tharathep shared the progress on the UI design, created in Figma. The design is clean, simple, and user-friendly, particularly suited for elderly users. Feedback was provided to adjust the spacing, increase font sizes, and ensure consistency across elements like transaction history and scheduled payments. We discussed the colour scheme, agreeing on a light blue theme for consistency and ease on the eyes.
- - Tharathep will make the necessary adjustments and finalize the design for review.
+  - Tharathep shared the progress on the UI design, created in Figma. The design is clean, simple, and user-friendly, particularly suited for elderly users. Feedback was provided to adjust the spacing, increase font sizes, and ensure consistency across elements like transaction history and scheduled payments. We discussed the colour scheme, agreeing on a light blue theme for consistency and ease on the eyes.
+  - Tharathep will make the necessary adjustments and finalize the design for review.
 
 -System Sequence Diagrams:
  - We discussed the creation of process diagrams, focusing on processes like making transactions and logging in.
