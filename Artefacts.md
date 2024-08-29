@@ -47,6 +47,7 @@
 
 ![image](https://github.com/user-attachments/assets/394c9eec-e8e2-4e03-9aef-023c395e0820)
 
+Figma link: https://www.figma.com/design/d5msRmpVo8s1rLDC15AfUc/OnlineBanking?node-id=0-1&t=cC9z80Lko8wOediI-1
 
 ## Backend
 
