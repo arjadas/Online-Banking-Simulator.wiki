@@ -1,7 +1,7 @@
 **ID** | **Epic** | **As a** | **I want to** | **So that** | **Size estimation** | **Priority** | **Justification**
 -- | -- | -- | -- | -- | -- | -- | --
 1 | Account Management | Student | create my own account with name, email, and password | I can start using the online banking application | Medium | High | Essential for user onboarding
-2 | Account Management | Student | view my account details including BSB, account number, PayID, current balance, upcoming bills, incoming and outgoing transaction details, bank statement, and proof of account | I can manage and track my financial activities | Large | High | Crucial for personal financial management
+2 | | Student | view my account details including BSB, account number, PayID, current balance, upcoming bills, incoming and outgoing transaction details, bank statement, and proof of account | I can manage and track my financial activities | Large | High | Crucial for personal financial management
 3 | Account Management | Student | login and logout with simple steps (email and password) | I can securely access and exit my account | Small | High | Fundamental for account security
 4 | Transactions | Student | make and schedule transactions | I can efficiently manage my financial transfers | Large | High | Key for managing personal finances
 5 | Transactions | Student | create and edit recurring payments | I can automate regular payments | Medium | Medium | Useful for managing regular expenses
