@@ -41,7 +41,10 @@
 
 ## Software Architecture
 
-## Component Diagram
+## Process Diagram
+
+System Sequence Diagram
+![System Sequence](https://github.com/user-attachments/assets/d59e412c-779e-47ff-98b6-e57cebe7850c)
 
 ## Web Interface
 
