@@ -4,64 +4,106 @@
 
 ### 07-08-2024
 
-meeting time - 1h 40m
-attendee - everyone.
+Meeting Duration - 1 hour 40 minutes
 
-ask tutor on what tech stack is preferred to use.
+Attendees - Aden Diamond, Arja Das, Tharathep Chaiwanichkul, Fahim Faysal, Razeen Asief.
 
-techs currently in mind:
+**Agenda:**
 
-Front end- HTML, CSS, JavaScript, React. 
-Backend - NodeJS, mySql, Python Django REST.
+- Discussion on Preferred Tech Stack
+- Task Assignments
+- Planning for Client Meeting
+- Security Considerations
+- Scheduling In-Person Meetings
 
-Fahim- frontend
-Aden- mediator, frontend
-Tharathep- backend
-Razeen- backend
-Arja- backend
+**Key Points Discussed:**
 
-Thursday - 6pm preferred for in-person meetings.
-ask tutor what's emotional requirement.
+- Preferred Tech Stack:
 
-implement recaptcha for preventing ddos attacks.
+  - We discussed potential technologies for both the front-end and back-end development of the project.
+  - Front-End: HTML, CSS, JavaScript, React were proposed.
+  - Back-End: NodeJS, MySQL, and Python Django REST were considered.
+  - We will ask tutor about the preferred tech stack for the project.
 
-questions to ask the client:
+- Task Assignments:
 
-- what do you want the product to be like? web-app?
-- what components/features they want in the web app?
-- how do you want the web-app to look like? ask for colour scheme? like position of the components.
-- need any graphics for the product?
-- same name or need a new name?
-- what do you prioritise in this application? visual aesthetics or features?
-// - what kind of security measure do you want in the app? deny 2FA. just email and pass should be enough.
-2FA is not related to banking and we want to focus on teaching banking instead of security measures, also this might be confusing to elderly people.
+  - Fahim: Focus on front-end development, working with HTML, CSS, JavaScript, and React. May act as Product Owner.
+  - Aden: Serve as a mediator between the front-end and back-end teams while also contributing to front-end development.
+  - Tharathep: Responsible for back-end development.
+  - Razeen: Assist with back-end development; is also willing to work in the front-end.
+  - Arja: Taking responsibility as the scrum master. Organising everything in the team. Act as the Product Owner. Also contribute in the backend.
 
-helpful links:
+- Planning for client meeting:
+  Brainstormed questions to ask the client regarding the product's requirements. Below are some of the quesions:
 
-https://react.dev/learn/tutorial-tic-tac-toe
+  - what do you want the product to be like? web-app?
+  - what components/features do you want in the web app?
+  - how do you want the web-app to look like? ask for colour scheme? like position of the components.
+  - need any graphics for the product? Any visual preference?
+  - same name or need a new name?
+  - what do you prioritise in this application? visual aesthetics or features?
+  - what kind of security measure do you want in the app? deny 2FA. just email and pass should be enough.
+  - 2FA is not related to banking and we want to focus on teaching banking instead of security measures, also this might be confusing to elderly people.
 
-https://react.dev/reference/react/hooks
+- Scheduling In-Person Meetings:
 
-https://www.youtube.com/watch?v=zb3Qk8SG5Ms&list=PL4cUxeGkcC9jsz4LDYc6kv3ymONOKxwBU
+  - We agreed that Thursday at 6 PM would be the preferred time for in-person meetings.
 
-npmjs.com/package/mysql
+**Next Steps:**
+- Consult with the tutor on the preferred tech stack and emotional requirements for the project (what is emotional requirement?).
+- Prepare questions for the upcoming client meeting to gather detailed requirements.
+- Begin learning the necessary tech stack for the front-end and back-end tasks.
+
+**Helpful links:**
+
+- [React Tutorial: Tic-Tac-Toe] (https://react.dev/learn/tutorial-tic-tac-toe)
+
+- [React Hooks Reference] (https://react.dev/reference/react/hooks)
+
+- [NodeJs YouTube Playlist] (https://www.youtube.com/watch?v=zb3Qk8SG5Ms&list=PL4cUxeGkcC9jsz4LDYc6kv3ymONOKxwBU)
+
+- [MySQL NPM Package] (npmjs.com/package/mysql)
 
 ### 18-08-2024
 
-meeting time - 50m
-attendee - Aden, Arja, Tharathep.
+Meeting Duration - 50 minutes
+Attendees - Aden Diamond, Arja Das, Tharathep Chaiwanichkul
 
-Task distribution and Brainstorming.
+**Agenda:**
+- Task Distribution
+- Brainstorming Session
 
-User stories - assigned to Tharathep.
+**Key Points Discussed:**
 
-Personas - assigned to Aden and Fahim.
+Distributed tasks among members to ensure all aspects of the project are covered and to maintain progress.
 
-GitWiki - assigned to Arja and Razeen.
+- User Stories:
+  - Tharathep is assigned the task of developing the user stories aligning with the project objectives.
+- Personas:
+  - Aden and Fahim are tasked with creating and detailing the personas to represent different user types effectively.
+- GitWiki:
+  - Arja is assigned the responsibility of updating and maintaining the Git Wiki to ensure that all project documentation is organized and accessible. He should make sure the Git Wiki is comprehensive and user-friendly.
+- Figma:
+  - Razeen, Fahim and Tharathep wants to learn figma and should watch youtube tutorials.
+
+**Brainstorming Session:**
+
+- We conducted a brainstorming session to generate ideas and clarify approaches for the tasks assigned.
+- Arja proposed ideas for user stories and personas, asking further opinion from teammates to accurately reflect the needs of the project. 
+
+**Next Steps:**
+
+- Each team member will work on their assigned tasks and prepare for the next meeting.
+- Progress will be reviewed in the next meeting, and updates will be made to the Git Wiki as necessary.
+
+**Notes:**
+
+We emphasised the importance of timely completion of tasks to maintain the project timeline.
 
 ### 21-08-2024
 
-Meeting Time - 2h 10m
+Meeting Duration - 2 hours 10 minutes
+
 Attendees - Aden Diamond, Arja Das, Tharathep Chaiwanichkul, Fahim Faysal, Razeen Asief.
 
 **Agenda:**
@@ -69,21 +111,45 @@ Attendees - Aden Diamond, Arja Das, Tharathep Chaiwanichkul, Fahim Faysal, Razee
 - Brainstorming for UI and Motivational Models
 - Task Assignments and Deadlines
 
-Sketching and further UI ideas assigned to Razeen and Fahim.
+**Key Points Discussed:**
 
-Creating Motivational model assigned to Arja.
+- Review of User Stories and Personas:
+  - We reviewed the user stories written by Tharathep and personas by Fahim to ensure they align with the project goals and requirements.
+  - Some adjustments were discussed to better capture user needs and motivations.
 
-Creating Use cases assigned to Tharatep.
+- Brainstorming for UI and Motivational Models:
+  - Brainstormed ideas for the motivational model.
+  - Arja, Razeen and Fahim proposed several ideas for improving the user interface, with a focus on creating a clean and user-friendly experience.
+  - Aden and Arja discussed about the architecture design.
 
-Architecture Design, Aden will start working on it.
+**Task Assignments:**
 
-Everyone is supposed to finish the task by Saturday.
+- UI Design:
+  - Razeen and Fahim are assigned to further sketch and develop UI ideas based on the brainstorming session.
+  - Motivational Model: Arja is tasked with drafting the motivational model. Razeen will create the model using online tool (draw.io).
+  - Use Cases: Tharathep will be responsible for creating detailed use cases that cover the core functionalities of the project.
+  - Architecture Design: Aden will begin working on the architecture design, laying the foundation for the technical structure of the project.
+  - User stories: Arja will work on revamping the user stories. The format needs to be changed.
+
+**Final Deliverables and Timeline:**
+
+- We agreed that all assigned tasks should be completed by Saturday to stay on track with the project timeline.
+- All deliverables should be uploaded to the Git Wiki for review before the next meeting.
+
+**Next Steps:**
+- Arja will consolidate feedback and update the Git Wiki with the latest progress.
+- We will review the updated designs, models, and use cases in the next meeting.
+
+**Notes:**
+
+We decided to maintain consistency in meeting logs for project documentation purposes.
+
 
 ### 21-08-2024
 
-Meeting Time - 1h
+Meeting Duration - 1 hour
+
 Attendees - Arja Das, Tharathep Chaiwanichkul, Fahim Faysal, Razeen Asief
-Meeting Summary - Project Update
 
 **Agenda:**
 - Review of UI Design
