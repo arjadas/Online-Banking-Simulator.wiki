@@ -41,7 +41,7 @@
 
 ## Software Architecture
 
-![](images/Architecural Design.drawio.png)
+![](images/ArchitecuralDesign.png)
 
 ## Process Diagram
 
