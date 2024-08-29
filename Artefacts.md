@@ -45,7 +45,7 @@
 
 ## Web Interface
 
-![Figma UI Online Banking](https://github.com/user-attachments/assets/15a5d140-8d06-40d0-af9b-ad377289de94)
+![image](https://github.com/user-attachments/assets/394c9eec-e8e2-4e03-9aef-023c395e0820)
 
 
 ## Backend
