@@ -56,13 +56,13 @@ Attendees - Aden Diamond, Arja Das, Tharathep Chaiwanichkul, Fahim Faysal, Razee
 
 **Helpful links:**
 
-- [React Tutorial: Tic-Tac-Toe] (https://react.dev/learn/tutorial-tic-tac-toe)
+- [React Tutorial: Tic-Tac-Toe](https://react.dev/learn/tutorial-tic-tac-toe)
 
-- [React Hooks Reference] (https://react.dev/reference/react/hooks)
+- [React Hooks Reference](https://react.dev/reference/react/hooks)
 
-- [NodeJs YouTube Playlist] (https://www.youtube.com/watch?v=zb3Qk8SG5Ms&list=PL4cUxeGkcC9jsz4LDYc6kv3ymONOKxwBU)
+- [NodeJs YouTube Playlist](https://www.youtube.com/watch?v=zb3Qk8SG5Ms&list=PL4cUxeGkcC9jsz4LDYc6kv3ymONOKxwBU)
 
-- [MySQL NPM Package] (npmjs.com/package/mysql)
+- [MySQL NPM Package](npmjs.com/package/mysql)
 
 ### 18-08-2024
 
