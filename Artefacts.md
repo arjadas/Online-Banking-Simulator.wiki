@@ -45,6 +45,8 @@
 
 ## Web Interface
 
+https://www.figma.com/design/d5msRmpVo8s1rLDC15AfUc/OnlineBanking?node-id=0-1&t=cC9z80Lko8wOediI-1
+
 ## Backend
 
 ## Database
