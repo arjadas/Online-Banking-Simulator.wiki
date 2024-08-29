@@ -6,8 +6,9 @@
 4 | Transactions | Student | make and schedule transactions | I can efficiently manage my financial transfers | Large | High | Key for managing personal finances
 5 | Transactions | Student | create and edit recurring payments | I can automate regular payments | Medium | Medium | Useful for managing regular expenses
 
--- | -- | -- | -- | -- | -- | -- | --
+
 6 | Transactions | Student | save others' account information for future transactions | I don’t have to re-enter details each time | Medium | Medium | Increases convenience for future transactions
+-- | -- | -- | -- | -- | -- | -- | --
 7 | Notifications | Student | get notifications for transactions and upcoming bills | I stay informed about my account activities | Medium | Medium | Keeps users updated on financial status
 8 | Notifications | Student | receive important updates in a separate notification window | I can easily find critical information | Medium | Medium | Helps in highlighting important updates
 9 | Account Management | Student | customize the font in my personal account | I can enhance readability and ease of use | Small | Low | Personalizes user experience
