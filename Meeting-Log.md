@@ -61,12 +61,13 @@ GitWiki - assigned to Arja and Razeen.
 
 ### 21-08-2024
 
-meeting time - 2h 10m
-attendee - everyone.
+Meeting Time - 2h 10m
+Attendees - Aden Diamond, Arja Das, Tharathep Chaiwanichkul, Fahim Faysal, Razeen Asief.
 
-reviewing User stories and Personas.
-
-Brainstorming for UI and Motivational models.
+**Agenda:**
+- Review of User Stories and Personas
+- Brainstorming for UI and Motivational Models
+- Task Assignments and Deadlines
 
 Sketching and further UI ideas assigned to Razeen and Fahim.
 
@@ -80,12 +81,9 @@ Everyone is supposed to finish the task by Saturday.
 
 ### 21-08-2024
 
-meeting time - 1h
-attendee - arja, fahim, razeen, tharathep.
-
+Meeting Time - 1h
+Attendees - Arja Das, Tharathep Chaiwanichkul, Fahim Faysal, Razeen Asief
 Meeting Summary - Project Update
-
-Attendees: Arja Das, Tharathep Chaiwanichkul, Fahim Faysal, Razeen Asief
 
 **Agenda:**
 - Review of UI Design
@@ -96,31 +94,29 @@ Attendees: Arja Das, Tharathep Chaiwanichkul, Fahim Faysal, Razeen Asief
 **Key Points Discussed:**
 
 - UI Design:
-Tharathep shared the progress on the UI design, created in Figma. The design is clean, simple, and user-friendly, particularly suited for elderly users. Feedback was provided to adjust the spacing, increase font sizes, and ensure consistency across elements like transaction history and scheduled payments. We discussed the colour scheme, agreeing on a light blue theme for consistency and ease on the eyes.
+ - Tharathep shared the progress on the UI design, created in Figma. The design is clean, simple, and user-friendly, particularly suited for elderly users. Feedback was provided to adjust the spacing, increase font sizes, and ensure consistency across elements like transaction history and scheduled payments. We discussed the colour scheme, agreeing on a light blue theme for consistency and ease on the eyes.
+ - Tharathep will make the necessary adjustments and finalize the design for review.
 
-Tharathep will make the necessary adjustments and finalize the design for review.
+-System Sequence Diagrams:
+ - We discussed the creation of process diagrams, focusing on processes like making transactions and logging in.
+ - It was noted that creating diagrams for every process might be too time-consuming, so we'll prioritize key processes.
 
-System Sequence Diagrams:
-We discussed the creation of process diagrams, focusing on processes like making transactions and logging in.
-It was noted that creating diagrams for every process might be too time-consuming, so we'll prioritize key processes.
-
-Arja will consult with Eldon to confirm how many sequence diagrams are necessary.
+**Arja will consult with Eldon to confirm how many sequence diagrams are necessary.**
 
 - Database Model:
-The need for a database model was confirmed, with a focus on keeping it simple and functional.
+ - The need for a database model was confirmed, with a focus on keeping it simple and functional.
+ - Razeen and/or Aden will work on the database model, ensuring it’s ready for review.
 
-Razeen will work on the database model, ensuring it’s ready for review.
-Final Deliverables and Timeline:
+**Final Deliverables and Timeline:**
+ - We discussed the submission timeline, with a target to complete all models and diagrams by the end of the week.
+ - Arja emphasized the importance of having all deliverables in the Git Wiki before the next meeting to ensure Eldon can review them.
 
-We discussed the submission timeline, with a target to complete all models and diagrams by the end of the week.
-Arja emphasized the importance of having all deliverables in the Git Wiki before the next meeting to ensure Eldon can review them.
-
-All team members to finalize their respective tasks and upload them to the Git Wiki.
+**All team members to finalize their respective tasks and upload them to the Git Wiki.**
 
 - Next Steps:
-Arja will consolidate feedback and update the Git Wiki.
-Razeen will finish the motivational model. Fahim and Tharathep will finish the UI in figma.
-The team will present the updated designs and models to Eldon for final feedback.
+ - Arja will consolidate feedback and update the Git Wiki.
+ - Razeen will finish the motivational model. Fahim and Tharathep will finish the UI in figma.
+ - The team will present the updated designs and models to Eldon for final feedback.
 
 **Notes:**
 We decided to be present consistently in meetings to meet project rubric requirements.
