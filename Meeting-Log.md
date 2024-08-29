@@ -95,7 +95,7 @@ Attendees: Arja Das, Tharathep Chaiwanichkul, Fahim Faysal, Razeen Asief
 
 **Key Points Discussed:**
 
-UI Design:
+- UI Design:
 Tharathep shared the progress on the UI design, created in Figma. The design is clean, simple, and user-friendly, particularly suited for elderly users. Feedback was provided to adjust the spacing, increase font sizes, and ensure consistency across elements like transaction history and scheduled payments. We discussed the colour scheme, agreeing on a light blue theme for consistency and ease on the eyes.
 
 Tharathep will make the necessary adjustments and finalize the design for review.
@@ -106,7 +106,7 @@ It was noted that creating diagrams for every process might be too time-consumin
 
 Arja will consult with Eldon to confirm how many sequence diagrams are necessary.
 
-Database Model:
+- Database Model:
 The need for a database model was confirmed, with a focus on keeping it simple and functional.
 
 Razeen will work on the database model, ensuring it’s ready for review.
@@ -117,11 +117,12 @@ Arja emphasized the importance of having all deliverables in the Git Wiki before
 
 All team members to finalize their respective tasks and upload them to the Git Wiki.
 
-Next Steps:
+- Next Steps:
 Arja will consolidate feedback and update the Git Wiki.
+Razeen will finish the motivational model. Fahim and Tharathep will finish the UI in figma.
 The team will present the updated designs and models to Eldon for final feedback.
 
-Notes:
+**Notes:**
 We decided to be present consistently in meetings to meet project rubric requirements.
 
 # Stand-Ups
