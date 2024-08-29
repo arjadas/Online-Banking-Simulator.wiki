@@ -1,5 +1,44 @@
 # Client Meetings
 
+### 09-08-2024
+
+### 16-08-2024
+
+Meeting Duration - 20 minutes
+
+Attendees:
+- Client:
+  - Cheryl
+- Team:
+  - Arja Das
+  - Razeen Asief
+
+**Agenda:**
+- Discussion of Key Features for the Web App
+- User Account Management and Security
+- Transaction and Bill Management Features
+- Additional Functionality and Complexity Considerations
+
+***Key Points Discussed:*
+
+
+
+asked client what features they want most priority in the web app, and according to that, we will start working.
+client responded with the following:
+- users/students should be able to create and account and log in very easily with minimal amount of credentials. We decided to included email, name and password for creating an account, and for logging in, only email and password (email is unique but name may not be). Client was happy with that.
+- users/students should be able to view transaction history of 2 months at maximum. No need to store transactions made more than that.
+- the dimensions should be resizable so that users can use it on variety of devices.
+- users/students should be able to make transactions/ transfer money using BPay, PayID, or normally using BSB and account number.
+- users/students should be able to schedule bills.
+- accounts of users should be automatically deleted after 10 weeks.
+  - we introduced the idea that users should be notified via notification or email one week prior account deletion, and the client was very happy with that.
+
+these are some features that the client wants to be in the app. it may also have any other features like a normal banking app, but need to make sure it's not very complex.
+
+we also proposed the idea of OTP because nowadays banking apps do use OTPs as one of their security measures and elderly people can learn this through the app. Client was happy with the idea, but they said it's a complicated process for logging in. Using OTP will also come with a fee for the sending of messages through mobile networks which is clearly to be avoided.
+
+### 30-08-2024
+
 # Team Meetings
 
 ### 07-08-2024
