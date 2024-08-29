@@ -110,4 +110,12 @@ Everyone is supposed to finish the task by Saturday.
 | Razeen |  | |  |
 | Tharathep |  |  |  |
 
-# Mentor Meetings
+### 30-08-2024
+
+| Name | What have you completed since the last stand-up| What do you plan to do until the next stand-up | Is there anything blocking you? |
+|------------|------------|---------------|---------------|
+| Aden |  |  |  |
+| Arja |  |  |  |
+| Fahim |  |  |  |
+| Razeen |  | |  |
+| Tharathep |  |  |  |
