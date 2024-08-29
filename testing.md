@@ -1,6 +1,4 @@
-<html>
-<body>
-<!--StartFragment-->
+
 ID | Epic | As a | I want to | So that | Size estimation | Priority | Justification
 -- | -- | -- | -- | -- | -- | -- | --
 1 | Account Management | User | view my account balance | I can easily see my current financial status | Medium | High | Essential for monitoring finances
@@ -13,7 +11,3 @@ ID | Epic | As a | I want to | So that | Size estimation | Priority | Justificat
 8 | Notifications | User | receive notifications for transactions | I stay informed about my account activities | Medium | Medium | Keeps users updated on account activity
 9 | Customer Support | User | contact customer support through chat | I can get help with my banking issues quickly | Large | Medium | Provides direct assistance and support
 10 | Mobile Banking | User | access my account via mobile app | I can manage my banking on the go | Large | High | Increases accessibility and convenience
-
-<!--EndFragment-->
-</body>
-</html>
