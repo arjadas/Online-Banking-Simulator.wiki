@@ -1,4 +1,4 @@
-ID | Epic | As a | I want to | So that | Size estimation | Priority | Justification
+**ID** | **Epic** | **As a** | **I want to** | **So that** | **Size estimation** | **Priority** | **Justification**
 -- | -- | -- | -- | -- | -- | -- | --
 1 | Account Management | Student | create my own account with name, email, and password | I can start using the online banking application | Medium | High | Essential for user onboarding
 2 | Account Management | Student | view my account details including BSB, account number, PayID, current balance, upcoming bills, incoming and outgoing transaction details, bank statement, and proof of account | I can manage and track my financial activities | Large | High | Crucial for personal financial management
