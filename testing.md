@@ -1,22 +1,6 @@
-**ID** | **Epic** | **As a** | **I want to** | **So that** | **Size estimation** | **Priority** | **Justification**
--- | -- | -- | -- | -- | -- | -- | --
-1 | Account Management | Student | create my own account with name, email, and password | I can start using the online banking application | Medium | High | Essential for user onboarding
-2 | | Student | view my account details including BSB, account number, PayID, current balance, upcoming bills, incoming and outgoing transaction details, bank statement, and proof of account | I can manage and track my financial activities | Large | High | Crucial for personal financial management
-3 | Account Management | Student | login and logout with simple steps (email and password) | I can securely access and exit my account | Small | High | Fundamental for account security
-4 | Transactions | Student | make and schedule transactions | I can efficiently manage my financial transfers | Large | High | Key for managing personal finances
-5 | Transactions | Student | create and edit recurring payments | I can automate regular payments | Medium | Medium | Useful for managing regular expenses
- | | | | | | |
-6 | Transactions | Student | save others' account information for future transactions | I don’t have to re-enter details each time | Medium | Medium | Increases convenience for future transactions
-7 | Notifications | Student | get notifications for transactions and upcoming bills | I stay informed about my account activities | Medium | Medium | Keeps users updated on financial status
-8 | Notifications | Student | receive important updates in a separate notification window | I can easily find critical information | Medium | Medium | Helps in highlighting important updates
-9 | Account Management | Student | customize the font in my personal account | I can enhance readability and ease of use | Small | Low | Personalizes user experience
-10 | Multi-Device Access | Student | access the app via multiple devices (mobile, tablet, or computer) | I can manage my account from any device | Large | High | Increases accessibility and flexibility
-11 | Default Transactions | Student | create, edit, and view default transactions | I can manage and track standard transactions | Medium | Medium | Facilitates regular transaction management
-12 | Account Management | Admin/Teacher | manage students' accounts including correcting transactions, adjusting bank balance, account details, and interest rates | I can ensure student accounts are accurate and up-to-date | Large | High | Critical for administrative accuracy
-13 | Account Management | Admin/Teacher | create, edit, and view default transactions for students | I can ensure students have appropriate transaction setups | Medium | Medium | Ensures consistency in default transactions
-14 | Account Management | Admin/Teacher | edit student account’s name | I can keep student records up-to-date | Medium | Medium | Important for maintaining accurate records
-15 | Account Management | Admin/Teacher | reset student account’s password | Students can regain access if they forget their password | Medium | High | Essential for account recovery
-16 | Account Management | Admin/Teacher | delete student’s account | I can remove inactive or incorrect accounts | Medium | Medium | Necessary for account management
-17 | Account Management | Admin/Teacher | view all currently active accounts | I can oversee and manage all student accounts | Large | High | Important for administrative oversight
-18 | Communication | Admin/Teacher | send messages/announcements to students’ accounts | I can communicate important information directly | Medium | Medium | Enhances communication with students
-19 | Account Management | Admin/Teacher | operate as a student account | I can understand the student experience | Medium | Medium | Provides insight into user experience
+helloe
+
+- this is first point
+  - this is second point
+    - this is third point
+      - this is fourth point
