@@ -93,7 +93,7 @@ attendee - arja, fahim, razeen, tharathep.
 | Arja | Find youtube tutorials about the possible tech stack we'll use | Finalise the tech stack, push an initial commit to GitHub | other subject's assignments |
 | Fahim | Learn HTML by watching youtube crash course |  Work with teammates to decide on what frameworks we are going to use and learn CSS | Assignments from different subjects |
 | Razeen |  | |  |
-| Tharathep |  |  |  |
+| Tharathep | Learn basic HTML and CSS on Grok and Youtube | Learn about Node.js and javascript | Assignments from different subjects and personal commitments |
 
 ### 17-08-2024
 
@@ -103,7 +103,7 @@ attendee - arja, fahim, razeen, tharathep.
 | Arja |  |  |  |
 | Fahim | Learn CSS by watching youtube crash course | Personas in Xtensio and learn React | Assignments from different subjects |
 | Razeen |  | |  |
-| Tharathep |  |  |  |
+| Tharathep | Learn javascript, general web development process, and a little on node.js from tutorials online | Learn more on Node.js | Assignments from different subjects and personal commitments |
 
 ### 23-08-2024
 
@@ -113,7 +113,7 @@ attendee - arja, fahim, razeen, tharathep.
 | Arja | Organised Team meetings for brainstorming and reviewing, assigned tasks to everyone, updated gitwiki, started working on the motivational model, | finish the motivational model; and according to our sprint, we should be finishing all the artefacts by week 6. | workload from other subjects, and mainly three assignments being released for my other subjects. |
 | Fahim | Finished personas and learning React using YouTube crash course | Complete UI sketches and diagram | Assignments and MST from different subjects |
 | Razeen |  | |  |
-| Tharathep |  |  |  |
+| Tharathep | Learn about Node.js and some application on Express.js and MongoDb. Completed user stories and Use Case diagram | Learn Figma and UI designing | Assignments from different subjects and personal commitments |
 
 ### 30-08-2024
 
