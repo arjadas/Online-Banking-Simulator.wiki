@@ -41,6 +41,8 @@
 
 ## Software Architecture
 
+![](images/Architecural Design.drawio.png)
+
 ## Process Diagram
 
 System Sequence Diagram
