@@ -78,6 +78,11 @@ Architecture Design, Aden will start working on it.
 
 Everyone is supposed to finish the task by Saturday.
 
+### 21-08-2024
+
+meeting time - 1h
+attendee - arja, fahim, razeen, tharathep.
+
 # Stand-Ups
 
 ### 10-08-2024
