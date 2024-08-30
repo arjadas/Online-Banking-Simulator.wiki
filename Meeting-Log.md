@@ -295,6 +295,6 @@ We decided to be present consistently in meetings to meet project rubric require
 |------------|------------|---------------|---------------|
 | Aden |  |  |  |
 | Arja |  |  |  |
-| Fahim | Finishing building the UI for the online banking simulator | Start writing the HTML and CSS code for the front end of the website | Assignments and MST from different subjects |
+| Fahim | Finished building the UI for the online banking simulator | Start writing the HTML and CSS code for the front end of the website | Assignments and MST from different subjects |
 | Razeen |  | |  |
 | Tharathep |  |  |  |
