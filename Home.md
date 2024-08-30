@@ -54,6 +54,8 @@ Cheryl
 
 **Fahim Faysal**
 
+![456499148_522504566990370_2867594307627770370_n](https://github.com/user-attachments/assets/50ac456a-4e51-4209-b030-f513adbcbe04)
+
 - Front-end Developer, Product Owner
 
 **Razeen Asief**
