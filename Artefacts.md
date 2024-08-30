@@ -41,7 +41,7 @@
 
 ### Process Diagram
 
-System Sequence Diagram
+System Sequence Diagram for transaction
 ![System Sequence](https://github.com/user-attachments/assets/d59e412c-779e-47ff-98b6-e57cebe7850c)
 
 ### Web Interface / UI
@@ -49,3 +49,4 @@ System Sequence Diagram
 ![image](https://github.com/user-attachments/assets/394c9eec-e8e2-4e03-9aef-023c395e0820)
 
 Figma link: https://www.figma.com/design/d5msRmpVo8s1rLDC15AfUc/OnlineBanking?node-id=0-1&t=cC9z80Lko8wOediI-1
+Design Goal: Clear, simple, and easy to navigate without having information overload. Make use of icons to assist in navigation.
