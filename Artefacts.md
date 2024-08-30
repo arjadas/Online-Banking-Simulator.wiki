@@ -36,8 +36,7 @@
 # Design
 
 ### Software Architecture
-
-![](images/ArchitecuralDesign.png)
+![Untitled Diagram](https://github.com/user-attachments/assets/ed735654-2c62-4e6e-ab65-c5890d359ce5)
 
 ### Process Diagram
 
