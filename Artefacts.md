@@ -35,8 +35,8 @@
 
 # Design
 
-### Software Architecture
-![Untitled Diagram](https://github.com/user-attachments/assets/ed735654-2c62-4e6e-ab65-c5890d359ce5)
+### System Architecture
+![Untitled Diagram (1)](https://github.com/user-attachments/assets/46e48c1b-75e9-4eb3-abe8-52300617589c)
 
 ### Process Diagram
 
