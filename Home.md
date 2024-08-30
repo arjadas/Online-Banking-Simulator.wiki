@@ -1,6 +1,8 @@
 # Project Overview
 
-### Project Name : Online-Banking Simulator
+### Project Name:
+
+**Online-Banking Simulator**
 
 ### Objective:
 
