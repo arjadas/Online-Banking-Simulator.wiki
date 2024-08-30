@@ -52,7 +52,7 @@ Cheryl
 
 - Mediator, Front-end Developer
 
-**Fahim Faisal**
+**Fahim Faysal**
 
 - Front-end Developer, Product Owner
 
