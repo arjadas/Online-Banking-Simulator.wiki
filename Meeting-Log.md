@@ -293,7 +293,7 @@ We decided to be present consistently in meetings to meet project rubric require
 
 | Name | What have you completed since the last stand-up| What do you plan to do until the next stand-up | Is there anything blocking you? |
 |------------|------------|---------------|---------------|
-| Aden |  |  |  |
+| Aden |  Finished system architecture diagram | Complete domain diagram and database model | Other demands from university and personal life
 | Arja |  |  |  |
 | Fahim | Finished designing the UI in Figma for the online banking simulator | Start writing the HTML and CSS code for the front end of the website | Assignments and MST from different subjects |
 | Razeen |  | |  |
