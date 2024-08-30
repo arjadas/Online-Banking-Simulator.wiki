@@ -1,10 +1,6 @@
-# Project Overview
-
-# Team Details
-
 # Requirements
 
-# User Story
+### User Story
 
 **ID** | **Epic** | **As a** | **I want to** | **So that** | **Size estimation** | **Priority** | **Justification**
 -- | -- | -- | -- | -- | -- | -- | --
@@ -29,9 +25,9 @@
 5.01 | Communication | Admin/Teacher | send messages/announcements to students’ accounts | I can communicate important information directly | Medium | Medium | Enhances communication with students
 
 
-# Motivational Model
+### Motivational Model
 
-# Personas
+### Personas
 
 ![](images/GladysDsouza.png)
 ![](images/JohnnyMarlow.png)
@@ -39,23 +35,17 @@
 
 # Design
 
-## Software Architecture
+### Software Architecture
 
 ![](images/ArchitecuralDesign.png)
 
-## Process Diagram
+### Process Diagram
 
 System Sequence Diagram
 ![System Sequence](https://github.com/user-attachments/assets/d59e412c-779e-47ff-98b6-e57cebe7850c)
 
-## Web Interface
+### Web Interface / UI
 
 ![image](https://github.com/user-attachments/assets/394c9eec-e8e2-4e03-9aef-023c395e0820)
 
 Figma link: https://www.figma.com/design/d5msRmpVo8s1rLDC15AfUc/OnlineBanking?node-id=0-1&t=cC9z80Lko8wOediI-1
-
-## Backend
-
-## Database
-
-# Workflow
