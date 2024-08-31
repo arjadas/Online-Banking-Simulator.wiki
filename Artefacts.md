@@ -48,7 +48,7 @@ We will also create an Admin Console/Dashboard using **NocoDB **, an open-source
 We will also use **Docker **and GitHub to streamline our development, testing, and deployment processes through a robust CI/CD pipeline. Docker will play a crucial role by allowing us to package our entire application, including the RedwoodJS React front-end, the RedwoodJS back-end with the SQL database being used, and the Admin Console, into portable containers, ensuring that it runs consistently across different environments, whether on a developer’s local machine, a testing environment, or a production server, and to maintain consistency for collaborating and version controlling.
 
 See below for a system architecture diagram:
-![Architecural Design drawio](https://github.com/user-attachments/assets/62069d73-7720-46fe-bca4-0cfb79d564fc)
+![Architecural Design drawio (1)](https://github.com/user-attachments/assets/c7c73c28-d4cc-4908-a8df-da9cc818df58)
 
 ### Process Diagram
 
