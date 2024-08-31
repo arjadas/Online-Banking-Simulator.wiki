@@ -297,4 +297,4 @@ We decided to be present consistently in meetings to meet project rubric require
 | Arja |  |  |  |
 | Fahim | Finished designing the UI in Figma for the online banking simulator | Start writing the HTML and CSS code for the front end of the website | Assignments and MST from different subjects |
 | Razeen |  | |  |
-| Tharathep |  |  |  |
+| Tharathep | Designed and made the prototype UI on Figma and finished system sequence diagram | Update the prototype on Figma based on the meeting with the client | Assignments from different subjects and personal commitments |
