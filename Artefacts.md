@@ -43,11 +43,12 @@ On the React front-end, we will utilise **Redux** for a state management pattern
 
 On the back-end, we will connect the RedwoodJS Prisma ORM to a local **SQLite** database for development, which will be useful for its simplicity and portability. However, for production, this likely would not be a suitable solution, depending on the hosting service. We would likely set up a remote SQL server with MySQL or PostgreSQL etc, depending on the needs of our App's framework at the time and the platforms feasible to use.
 
-We will also create an Admin Console/Dashboard using **NocoDB** , an open-source "no-code" database UI platform that will allow any administrators to modify the data in the database, secured using Firebase Auth and role-based authentication, through the NocoDB ExpressJs middleware. This will for example, allow the client/class instructors to delete/create/modify simulated bank accounts and transactions manually by connecting to the same database as the Prisma ORM is connected to if the need to do so arises, or to help during development. We may also create and integrate a custom UI to use Firebase Auth API to allow the deletion/creation/modification of user accounts, or just redirect to the Firebase console for this workflow.
+We will also create an Admin Console/Dashboard using **NocoDB**, an open-source "no-code" database UI platform that will allow any administrators to modify the data in the database, secured using Firebase Auth and role-based authentication, through the NocoDB ExpressJs middleware. This will for example, allow the client/class instructors to delete/create/modify simulated bank accounts and transactions manually by connecting to the same database as the Prisma ORM is connected to if the need to do so arises, or to help during development. We may also create and integrate a custom UI to use Firebase Auth API to allow the deletion/creation/modification of user accounts, or just redirect to the Firebase console for this workflow.
 
 We will also use **Docker** and GitHub to streamline our development, testing, and deployment processes through a robust CI/CD pipeline. Docker will play a crucial role by allowing us to package our entire application, including the RedwoodJS React front-end, the RedwoodJS back-end with the SQL database being used, and the Admin Console, into portable containers, ensuring that it runs consistently across different environments, whether on a developer’s local machine, a testing environment, or a production server, and to maintain consistency for collaborating and version controlling.
 
 See below for a system architecture diagram:
+
 ![Architecural Design drawio (1)](https://github.com/user-attachments/assets/c7c73c28-d4cc-4908-a8df-da9cc818df58)
 
 ### Process Diagram
