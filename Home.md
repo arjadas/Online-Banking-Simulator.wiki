@@ -50,7 +50,8 @@ Cheryl
 
 **Aden Diamond**
 
-- Mediator, Front-end Developer
+![IMG_20220401_083331](https://github.com/user-attachments/assets/efefd4f3-80f6-40d5-9708-d054e11bc642)
+- Systems Coordinator, Back-end developer
 
 **Fahim Faysal**
 
