@@ -38,6 +38,8 @@
 ### System Architecture
 ![Untitled Diagram (1)](https://github.com/user-attachments/assets/46e48c1b-75e9-4eb3-abe8-52300617589c)
 
+We are utilising RedwoodJS, an opinionated (best-practices built-in) full-stack web app framework. Using this will speed up the development of our app since RedwoodJS includes many tools and paradigms out of the box, including React for the front end, NodeJS for the back end, GraphQL for API requests between the front and back ends, Prisma for an object-relational mapping tool (with major SQL flavours supported), security and authentication patterns (with external authentication provider support, for which we will use Firebase Auth, instead of building our own authentication, for security and time-saving purposes), and Jest and Storybook testing frameworks, which can all be created with a single script. Using RedwoodJS will also help our team to write more cohesively and coherently, by using a single standard.
+
 ### Process Diagram
 
 System Sequence Diagram for transaction
