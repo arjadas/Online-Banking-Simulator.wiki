@@ -35,7 +35,9 @@ This is included to describe the persona of a general client for our app, either
 ![](images/GladysDsouza.png)
 
 Example student personas:
+
 ![](images/JohnnyMarlow.png)
+
 
 ![](images/ArthurJohnson.png)
 
