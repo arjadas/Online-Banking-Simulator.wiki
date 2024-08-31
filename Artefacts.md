@@ -30,6 +30,7 @@
 ### Personas
 
 Example client persona:
+
 This is included to describe the persona of a general client for our app, either our actual client or hypothetical client if the app was licensed to be used for other clients.
 
 ![](images/GladysDsouza.png)
@@ -37,6 +38,7 @@ This is included to describe the persona of a general client for our app, either
 Example student personas:
 
 ![](images/JohnnyMarlow.png)
+
 
 
 ![](images/ArthurJohnson.png)
