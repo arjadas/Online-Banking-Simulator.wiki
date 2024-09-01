@@ -2,7 +2,7 @@
 
 ## 09-08-2024
 
-Meeting Duration - 10 minutes
+Meeting Duration - 15 minutes
 
 Attendees:
 - Client:
@@ -14,8 +14,23 @@ Attendees:
   - Tharathep Chaiwanichkul
   - Razeen Asief
 
-** to be written
+**Agenda:**
+- Project Introduction by the Client
+- Overview of the Current Application and Its Limitations
+- Team Introduction
 
+**Key Points Discussed:**
+
+- Project Introduction:
+  - Client introduced the project and provided an overview of the existing web application.
+  - She highlighted several key limitations of the current version, including:
+    - User dissatisfaction due to the outdated user interface.
+    - Lack of modern features such as payment scheduling.
+  - Client wants a modern version with more features but very simple and easy to use as the students are mostly elderly people.
+
+- Team Introduction:
+  - Each team member introduced themselves to the client, briefly mentioning their roles in the project.
+  - Our product owner shared the team's inspiration for choosing this project. Everyone had a common interest in improving learning experience for the elderly people.
 
 ## 16-08-2024
 
@@ -322,7 +337,7 @@ We decided to be present consistently in meetings to meet project rubric require
 
 ## 10-08-2024
 
-| Name | What have you completed since the last stand-up| What do you plan to do until the next stand-up | Is there anything blocking you? |
+| Name | What have you done since the last meeting| What do you plan to do until the next stand-up | Is there anything blocking you? |
 |------------|------------|---------------|---------------|
 | Aden | | Work with group to look into frameworks we will probably use | Other demands from university and personal life |
 | Arja | Find youtube tutorials about the possible tech stack we'll use | Finalise the tech stack, push an initial commit to GitHub | other subject's assignments |
