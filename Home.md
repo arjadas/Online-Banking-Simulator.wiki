@@ -1,14 +1,14 @@
 # Project Overview
 
-### Project Name:
+## Project Name:
 
 **Online-Banking Simulator**
 
-### Objective:
+## Objective:
 
 The goal of this project is to develop a simple and user-friendly web application tailored to elderly users. Users should be able to use this application to learn about online banking by performing basic banking tasks such as creating an account, logging in, viewing transaction history, making transactions, scheduling payments and a couple other features, all within an easy-to-use interface.
 
-### Key Features:
+## Key Features:
 
 **Account Management:**
 
@@ -31,7 +31,7 @@ The goal of this project is to develop a simple and user-friendly web applicatio
 - The application should avoid unnecessary complexity, particularly for the ease of use for elderly users.
 - Automatic deletion of accounts after 10 weeks of inactivity with prior notification.
 
-### Project Timeline:
+## Project Timeline:
 
 The project is structured in sprints, with the goal of completing all key features and deliverables by week 12. Regular updates will be provided to the client to ensure alignment with their expectations.
 
@@ -42,7 +42,7 @@ Cheryl
 
 # Team Details
 
-### Members
+## Members
 
 **Arja Das**
 
