@@ -352,7 +352,7 @@ We decided to be present consistently in meetings to meet project rubric require
 | Aden | Watched tutorials on React and NodeJS  | Personas on Xtensio | Other demands from university and personal life |
 | Arja |  |  |  |
 | Fahim | Learn CSS by watching youtube crash course | Personas in Xtensio and learn React | Assignments from different subjects |
-| Razeen |  | |  |
+| Razeen | Finished JS and Started learning node.js  | Finish Tutorials on node.js | other assignments |
 | Tharathep | Learn javascript, general web development process, and a little on node.js from tutorials online | Learn more on Node.js | Assignments from different subjects and personal commitments |
 
 ## 23-08-2024
@@ -362,7 +362,7 @@ We decided to be present consistently in meetings to meet project rubric require
 | Aden | Completed personas of example client and client customers | Complete architectural diagram | Other demands from university and personal life |
 | Arja | Organised Team meetings for brainstorming and reviewing, assigned tasks to everyone, updated gitwiki, started working on the motivational model, | finish the motivational model; and according to our sprint, we should be finishing all the artefacts by week 6. | workload from other subjects, and mainly three assignments being released for my other subjects. |
 | Fahim | Finished personas and learning React using YouTube crash course | Complete UI sketches and diagram | Assignments and MST from different subjects |
-| Razeen |  | |  |
+| Razeen | Learned Figma for UI Design  | Design the UI on Figma | Multiple assignments due in the next week |
 | Tharathep | Learn about Node.js and some application on Express.js and MongoDb. Completed user stories and Use Case diagram | Learn Figma and UI designing | Assignments from different subjects and personal commitments |
 
 ## 30-08-2024
@@ -372,5 +372,5 @@ We decided to be present consistently in meetings to meet project rubric require
 | Aden |  Finished system architecture diagram | Complete domain diagram and database model | Other demands from university and personal life
 | Arja |  |  |  |
 | Fahim | Finished designing the UI in Figma for the online banking simulator | Start writing the HTML and CSS code for the front end of the website | Assignments and MST from different subjects |
-| Razeen |  | |  |
+| Razeen | Finished designing the UI and Created some of the required artefacts  |Learn HTML and CSS | Multiple assignments due on this week and was not well for the past few days |
 | Tharathep | Designed and made the prototype UI on Figma and finished system sequence diagram | Update the prototype on Figma based on the meeting with the client | Assignments from different subjects and personal commitments |
