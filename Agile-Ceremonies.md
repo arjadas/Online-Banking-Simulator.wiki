@@ -87,6 +87,8 @@
 - What can be improved:
   - Balancing academic commitments with project work was challenging especially during peak time of the semester. Need better strategies for better time management.
 
+- The sprint duration lasted 3 weeks and we started a bit late, because in week 3, we were sure that we will be doing this project and we only started exploring the tech we will be going to use. Learning about them took some time.
+
 
 # Methods
 
