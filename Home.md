@@ -45,7 +45,7 @@ Cheryl
 ### Members
 
 **Arja Das**
-
+<img src="[image-url](https://github.com/user-attachments/assets/7099e67c-0924-4dde-bbda-744843e5d131)" alt="ArjaDas" width="300">
 - Scrum Master, Backend Developer
 
 **Aden Diamond**
