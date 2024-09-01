@@ -26,6 +26,8 @@
 
 
 ## Motivational Model
+![motivational Model](https://github.com/user-attachments/assets/159f2a44-411c-45d1-8451-f5777c970afb)
+
 
 ## Personas
 
