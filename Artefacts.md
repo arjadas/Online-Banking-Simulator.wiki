@@ -27,6 +27,9 @@
 
 ## Motivational Model
 The motivational model helps our team to fully understand the purpose and functionality of our software. It also allows us to analyze how a user should feel while using the software and how the software should be to a user.
+
+
+
 ![motivational](https://github.com/user-attachments/assets/02531fba-fb1d-435e-abc8-2973fd8d4f08)
 
 
