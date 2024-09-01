@@ -27,10 +27,14 @@ Agile practices are followed with the development process divided into sprints.
 - Communication is maintained through messaging platforms such as Teams.
 - Continuous collaboration on the project's GitHub repository.
 
+Please find details of the team meetings [here](https://github.com/arjadas/Online-Banking-Simulator/wiki/Meeting-Log#team-meetings).
+
 # Communication with Client
 
 - Scheduled client meetings to review progress and gather feedback.
 - Team presents features, design prototypes, and progress updates during these meetings.
+
+Please find details of the client meetings [here](https://github.com/arjadas/Online-Banking-Simulator/wiki/Meeting-Log#client-meetings).
 
 # Tools
 
