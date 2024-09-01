@@ -1,6 +1,6 @@
 # Stand-Ups
 
-## 10-08-2024
+## 9-08-2024
 
 | Name | What have you done since the last meeting| What do you plan to do by the next stand-up | Is there anything blocking you? |
 |------------|------------|---------------|---------------|
@@ -10,7 +10,7 @@
 | Razeen | Started Learning JavaScript and tried to understand the pros and Cons of different frameworks   | Try to finish learning JS and start working on creating artefacts | need to catch up with a subject that I lately enrolled  |
 | Tharathep | Learn basic HTML and CSS on Grok and Youtube | Learn about Node.js and javascript | Assignments from different subjects and personal commitments |
 
-## 17-08-2024
+## 16-08-2024
 
 | Name | What have you completed since the last stand-up| What do you plan to do until the next stand-up | Is there anything blocking you? |
 |------------|------------|---------------|---------------|
@@ -18,7 +18,7 @@
 | Arja | Organised a scrum meeting to discuss about the project. Browsed through some other frameworks to see and compare which one suits best to our project. Pushed an initial commit to GitHub with the infrastructure, where everybody can start working on | Get started with the project management tool and all the other tools for documentation. Start allocating tasks to the team and make a start on the design planning | workload from the university, and some other personal incidents |
 | Fahim | Learn CSS by watching youtube crash course | Personas in Xtensio and learn React | Assignments from different subjects |
 | Razeen | Finished JS and Started learning node.js  | Finish Tutorials on node.js | other assignments |
-| Tharathep | Learn javascript, general web development process, and a little on node.js from tutorials online | Learn more on Node.js | Assignments from different subjects and personal commitments |
+| Tharathep | Learn javascript, general web development process, and a little on node.js from tutorials online, Finished User stories | Learn more on Node.js, finish use case diagram | Assignments from different subjects and personal commitments |
 
 ## 23-08-2024
 
@@ -45,11 +45,30 @@
 
 ## Sprint 1
 
-**Goal: Finish planning out the project**
+**Overview**
 
-- The sprint lasted 3 weeks. Primary goal was to outline all the planning aand design tasks necessary to set the foundation for the project. The goal was to complete these tasks by week 6, ensuring that the team is fully prepared for the development phase.
+- **Duration**: 3 weeks (Week 4, 5 & 6)
 
-**Key Activities**
+**Sprint Planning**
+
+- Week 4
+  - Personas.
+  - User stories.
+  - Initial commit to git hub for the code.
+  - Continue learning the tech stack like NodeJS, Figma, React, JavaScript, etc.
+
+- Week 5
+  - Use Case Diagram
+  - Architecture Diagram
+  - Motivational Model
+  - Continue learning the tech stack meanwhile.
+
+- Week 6
+  - Web Interface / UI Design in Figma
+  - Process Model
+  - Database Model
+
+
 
 - We discussed and identified key deliverables for the sprint: user stories, personas, UI design, motivational models, use cases, and system architecture of the project.
 - Tasks were assigned to members ensuring pairwork is done.
