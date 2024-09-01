@@ -63,6 +63,7 @@ Cheryl
 - Front-end Developer, Product Owner
 
 **Razeen Asief**
+![IMG_2631](https://github.com/user-attachments/assets/f41076ca-5c90-4a68-a04f-a6cfb4753d69)
 
 - Backend and Front-end Developer
 
