@@ -61,6 +61,8 @@ See below for a system architecture diagram:
 
 ![Architecural Design drawio (1)](https://github.com/user-attachments/assets/c7c73c28-d4cc-4908-a8df-da9cc818df58)
 
+## Database Models
+
 See below for a domain model:
 
 ![domain drawio](https://github.com/user-attachments/assets/8128e154-51cb-4456-b2be-fb5d2c3a8f8d)
