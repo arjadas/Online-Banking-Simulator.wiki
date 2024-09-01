@@ -91,7 +91,10 @@ Note:
 ## Process Diagram
 
 System Sequence Diagram for transaction
+
 ![System Sequence](https://github.com/user-attachments/assets/d59e412c-779e-47ff-98b6-e57cebe7850c)
+
+To make a transaction, the user is required to be on the online banking simulator. In this example we assume that the user has logged in successfully on to their personal account. While logged in, the user can make a transaction to other users. When the user tries to make a transaction, the server will perform a test to determine whether the accounts, both the sender and the recipient, are valid (exist on the server and enough balance). If the accounts are valid, the server will carry out the transaction and update a new balance. If the accounts are invalid, the server will return an error.
 
 ## Web Interface / UI
 
