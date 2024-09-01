@@ -8,6 +8,8 @@ The team uses Agile methodology to achieve the tasks. Each member has specific r
 
 - Developers: Each member contributing to both design in front-end and functionality in back-end as needed.
 
+Please find team member details [here](https://github.com/arjadas/Online-Banking-Simulator/wiki#team-details)
+
 # Workflow
 
 **Development Workflow**
