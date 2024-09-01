@@ -96,4 +96,8 @@ System Sequence Diagram for transaction
 ![image](https://github.com/user-attachments/assets/394c9eec-e8e2-4e03-9aef-023c395e0820)
 Figma link: https://www.figma.com/design/d5msRmpVo8s1rLDC15AfUc/OnlineBanking?node-id=0-1&t=cC9z80Lko8wOediI-1
 
-Design Goal: Clear, simple, and easy to navigate without having information overload. Make use of icons to assist in navigation.
+Design Goal:
+- Clear, simple, and easy to navigate without having information overload. Only show necessary information while still allowing actions for more information such as drop down details on transaction history.
+- Make use of icons to assist in navigation.
+- Non-white and not distracting light background color to soothe the eyes.
+- Use design patterns and simple buttons clustering for ease of use.
