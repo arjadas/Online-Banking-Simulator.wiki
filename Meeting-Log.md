@@ -1,14 +1,29 @@
 # Client Meetings
 
-### 09-08-2024
+## 09-08-2024
 
-### 16-08-2024
+Meeting Duration - 10 minutes
+
+Attendees:
+- Client:
+  - Cheryl Ewin
+- Team:
+  - Arja Das
+  - Aden Diamond
+  - Fahim Faysal
+  - Tharathep Chaiwanichkul
+  - Razeen Asief
+
+** to be written
+
+
+## 16-08-2024
 
 Meeting Duration - 20 minutes
 
 Attendees:
 - Client:
-  - Cheryl
+  - Cheryl Ewin
 - Team:
   - Arja Das
   - Razeen Asief
@@ -52,11 +67,57 @@ Attendees:
 
 Regular updates will be provided to the client as the project progresses to ensure alignment with their expectations.
 
-### 30-08-2024
+## 30-08-2024
+
+Meeting Duration - 20 minutes
+
+Attendees:
+- Client:
+  - Cheryl Ewin
+- Team:
+  - Arja Das
+  - Aden Diamond
+  - Fahim Faysal
+  - Tharathep Chaiwanichkul
+
+**Agenda:**
+- Review of Figma design for the web app
+- Client Feedback on Transaction History Presentation
+- Confirmation of Theme, Colors, and UI Elements
+- Discussion on Netbank Savings Account Features
+- PayID Payment Option Clarifications
+- Consideration of Additional Features
+
+**Key Points Discussed:**
+
+- Figma Design Presentation:
+  - Client was impressed with the overall design and simplicity presented in the Figma prototype.
+
+- Transaction History preference:
+  - Client requested that the transaction history be displayed as a simple list, and details only to be shown when clicked on it.
+  - We confirmed with the client that the details will be shown as a drop-down, rather than a pop-up window.
+
+- Theme and Visual Design: 
+  - The client liked the theme and the background colour as it was simple and easy on the eyes.
+  - The client was pleased with the positioning of the logo and buttons and other elements, expressing satisfaction with the concept.
+
+- Netbank Savings account feature:
+  - We inquired whether the client wanted a monthly interest feature for the netbank savings account. She expressed interest in including this feature if possible.
+
+- PayID Payment Option:
+  - We discussed that payID will involve users signing in with a number. The client agreed to include PayID but suggested that users could send money using a dummy phone number for simplicity, just so that they get familiar with the feature.
+
+- Additional Features:
+  - The client requested an additional section to display the user’s credit card, showing both the front and back sides along with card details.
+
+**Notes:**
+
+The client was happy with the concept and design as is looking forward to the completion of the project.
+The team will continue working on the project, following the feedback and ensuring regular updates are provided to the client.
 
 # Team Meetings
 
-### 07-08-2024
+## 07-08-2024
 
 Meeting Duration - 1 hour 40 minutes
 
@@ -118,7 +179,7 @@ Attendees - Aden Diamond, Arja Das, Tharathep Chaiwanichkul, Fahim Faysal, Razee
 
 - [MySQL NPM Package](npmjs.com/package/mysql)
 
-### 18-08-2024
+## 18-08-2024
 
 Meeting Duration - 50 minutes
 Attendees - Aden Diamond, Arja Das, Tharathep Chaiwanichkul
@@ -154,7 +215,7 @@ Distributed tasks among members to ensure all aspects of the project are covered
 
 We emphasised the importance of timely completion of tasks to maintain the project timeline.
 
-### 21-08-2024
+## 21-08-2024
 
 Meeting Duration - 2 hours 10 minutes
 
@@ -199,7 +260,7 @@ Attendees - Aden Diamond, Arja Das, Tharathep Chaiwanichkul, Fahim Faysal, Razee
 We decided to maintain consistency in meeting logs for project documentation purposes.
 
 
-### 29-08-2024
+## 29-08-2024
 
 Meeting Duration - 1 hour
 
@@ -259,7 +320,7 @@ We decided to be present consistently in meetings to meet project rubric require
 
 # Stand-Ups
 
-### 10-08-2024
+## 10-08-2024
 
 | Name | What have you completed since the last stand-up| What do you plan to do until the next stand-up | Is there anything blocking you? |
 |------------|------------|---------------|---------------|
@@ -269,7 +330,7 @@ We decided to be present consistently in meetings to meet project rubric require
 | Razeen |  | |  |
 | Tharathep | Learn basic HTML and CSS on Grok and Youtube | Learn about Node.js and javascript | Assignments from different subjects and personal commitments |
 
-### 17-08-2024
+## 17-08-2024
 
 | Name | What have you completed since the last stand-up| What do you plan to do until the next stand-up | Is there anything blocking you? |
 |------------|------------|---------------|---------------|
@@ -279,7 +340,7 @@ We decided to be present consistently in meetings to meet project rubric require
 | Razeen |  | |  |
 | Tharathep | Learn javascript, general web development process, and a little on node.js from tutorials online | Learn more on Node.js | Assignments from different subjects and personal commitments |
 
-### 23-08-2024
+## 23-08-2024
 
 | Name | What have you completed since the last stand-up| What do you plan to do until the next stand-up | Is there anything blocking you? |
 |------------|------------|---------------|---------------|
@@ -289,7 +350,7 @@ We decided to be present consistently in meetings to meet project rubric require
 | Razeen |  | |  |
 | Tharathep | Learn about Node.js and some application on Express.js and MongoDb. Completed user stories and Use Case diagram | Learn Figma and UI designing | Assignments from different subjects and personal commitments |
 
-### 30-08-2024
+## 30-08-2024
 
 | Name | What have you completed since the last stand-up| What do you plan to do until the next stand-up | Is there anything blocking you? |
 |------------|------------|---------------|---------------|
