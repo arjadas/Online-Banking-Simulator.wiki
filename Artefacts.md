@@ -1,6 +1,6 @@
 # Requirements
 
-### User Story
+## User Story
 
 **ID** | **Epic** | **As a** | **I want to** | **So that** | **Size estimation** | **Priority** | **Justification**
 -- | -- | -- | -- | -- | -- | -- | --
@@ -25,9 +25,9 @@
 5.01 | Communication | Admin/Teacher | send messages/announcements to students’ accounts | I can communicate important information directly | Medium | Medium | Enhances communication with students
 
 
-### Motivational Model
+## Motivational Model
 
-### Personas
+## Personas
 
 Example client persona:
 
@@ -45,7 +45,7 @@ Example student personas:
 
 # Design
 
-### System Architecture
+## System Architecture
 
 We are utilising **RedwoodJS**, an opinionated (best-practices built-in) full-stack web app framework. Using this will speed up the development of our app since RedwoodJS includes many tools and paradigms out of the box, including **React** for the front end, **NodeJS** for the back end, **GraphQL** for API requests between the front and back ends, **Prisma** for an object-relational mapping tool (with major **SQL** flavours supported), security and authentication patterns (with external authentication provider support, for which we will use **Firebase Auth**, instead of building our own authentication, for security and time-saving purposes), and **Jest** and **Storybook** testing frameworks (that we will be able to connect to our **GitHub** Version Control repository, through GitHub Actions), which can all be created with a single script. Using RedwoodJS will also help our team to write more cohesively and coherently, by using a single standard.
 
@@ -76,12 +76,12 @@ Note:
 - If a 'mock' transaction is made, so that the transaction is settled no matter the recipient address, if the account is not found from an address then a MockUser will be created on the fly. There will be pre-stored MockUsers to emulate example senders and recipients, like a landlord, tenant, nephew, or electric company.
 
 
-### Process Diagram
+## Process Diagram
 
 System Sequence Diagram for transaction
 ![System Sequence](https://github.com/user-attachments/assets/d59e412c-779e-47ff-98b6-e57cebe7850c)
 
-### Web Interface / UI
+## Web Interface / UI
 
 ![Home](https://github.com/user-attachments/assets/8ffc0562-352b-40e3-ae9d-da7da9ccff9a)
 
