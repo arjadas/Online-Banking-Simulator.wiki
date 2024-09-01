@@ -2,6 +2,8 @@
 
 ## User Story
 
+This user story document tries to capture some of the key tasks and goals of students and admins/teachers in using the online banking app. It focuses on making everyday banking easy and secure for students, while giving admins the access to manage accounts effectively and support students' financial experiences.
+
 **ID** | **Epic** | **As a** | **I want to** | **So that** | **Size estimation** | **Priority** | **Justification**
 -- | -- | -- | -- | -- | -- | -- | --
 1.01 | Account Management | Student | create an account with name, email, and password | I can start using the online banking application | Medium | High | Essential for user onboarding
