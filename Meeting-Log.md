@@ -308,7 +308,7 @@ Attendees - Aden Diamond, Arja Das, Tharathep Chaiwanichkul, Fahim Faysal, Razee
 
 - Database Model:
   - The need for a database model was confirmed, with a focus on keeping it simple and functional.
-  - Razeen and/or Aden will work on the database model, ensuring it’s ready for review.
+  - Arja and Aden will work on the database model, ensuring it’s ready for review.
 
 - Changes in packages:
   - Aden introduced a few updates. He provided some resources and asked us to learn about Redwood, GraphQL and Prisma. These packages are well suited to our project's needs.
@@ -341,7 +341,7 @@ We decided to be present consistently in meetings to meet project rubric require
 |------------|------------|---------------|---------------|
 | Aden | | Work with group to look into frameworks we will probably use | Other demands from university and personal life |
 | Arja | Find youtube tutorials about the possible tech stack we'll use | Organise a scrum meeting. Push an initial commit to GitHub | other subject's assignments |
-| Fahim | Learn HTML by watching youtube crash course |  Work with teammates to decide on what frameworks we are going to use and learn CSS | Assignments from different subjects |
+| Fahim | Learn HTML by watching youtube crash course | Work with teammates to decide on what frameworks we are going to use and learn CSS | Assignments from different subjects |
 | Razeen | Started Learning JavaScript and tried to understand the pros and Cons of different frameworks   | Try to finish learning JS and start working on creating artefacts | need to catch up with a subject that I lately enrolled  |
 | Tharathep | Learn basic HTML and CSS on Grok and Youtube | Learn about Node.js and javascript | Assignments from different subjects and personal commitments |
 
