@@ -46,7 +46,7 @@
 |------------|------------|---------------|---------------|
 | Aden | Finished domain and database model. | setting up components for frontend and backend | 
 | Arja |  | looked at the firebase authentication stuff, but generally creating the forms for signing, updating and deleting |  |
-| Fahim | HTML and CSS | working on the pages like home, transaction history, etc |  |
+| Fahim | Building draft of the home page using HTML, CSS & React | working on the pages like home, transaction history, etc |  |
 | Razeen |  |  |  |
 | Tharathep | Finished Figma added functionalities on the prototype | writing code for signup, login, and deletion features |  |
 
