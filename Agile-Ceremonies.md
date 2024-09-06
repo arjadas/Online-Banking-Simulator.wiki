@@ -40,6 +40,16 @@
 | Razeen | Finished designing the UI and Created some of the required artefacts  |Learn HTML and CSS | Multiple assignments due on this week and was not well for the past few days |
 | Tharathep | Designed and made the prototype UI on Figma and finished system sequence diagram | Update the prototype on Figma based on the meeting with the client | Assignments from different subjects and personal commitments |
 
+## 06-09-2024
+
+| Name | What have you completed since the last stand-up| What do you plan to do until the next stand-up | Is there anything blocking you? |
+|------------|------------|---------------|---------------|
+| Aden | Finished domain and database model. | setting up components for frontend and backend | 
+| Arja |  | looked at the firebase authentication stuff, but generally creating the forms for signing, updating and deleting |  |
+| Fahim | HTML and CSS | working on the pages like home, transaction history, etc |  |
+| Razeen |  |  |  |
+| Tharathep | Finished Figma added functionalities on the prototype | writing code for signup, login, and deletion features |  |
+
 
 # Sprints
 
