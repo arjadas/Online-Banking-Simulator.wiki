@@ -50,6 +50,16 @@
 | Razeen |  |  |  |
 | Tharathep | Finished Figma added functionalities on the prototype | writing code for signup, login, and deletion features | Assignments from different subjects and personal commitments |
 
+## 13-09-2024
+
+| Name | What have you completed since the last stand-up| What do you plan to do until the next stand-up | Is there anything blocking you? |
+|------------|------------|---------------|---------------|
+| Aden |  |  | 
+| Arja |  |  |  |
+| Fahim |  |  |  |
+| Razeen |  |  |  |
+| Tharathep |  |  |  |
+
 
 # Sprints
 
