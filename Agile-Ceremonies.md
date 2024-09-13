@@ -34,7 +34,7 @@
 
 | Name | What have you completed since the last stand-up| What do you plan to do until the next stand-up | Is there anything blocking you? |
 |------------|------------|---------------|---------------|
-| Aden | Finished system architecture diagram | Complete domain diagram and database model | Other demands from university and personal life
+| Aden | Finished system architecture diagram | Complete domain diagram and database model | Other demands from university and personal life |
 | Arja | Reconstructed the user stories with more information in it. Organised team meetings and a sprint retrospective session to discuss about our progress. | Finish reviewing all the models and finalise the gitwiki before the project review deadline. Get started on implementing our models into code | My laptop malfunctioned which took a huge chunk of time from me. Other consecutive assignments and quizzes. |
 | Fahim | Finished designing the UI in Figma for the online banking simulator | Start writing the HTML and CSS code for the front end of the website | Assignments and MST from different subjects |
 | Razeen | Finished designing the UI and Created some of the required artefacts  |Learn HTML and CSS | Multiple assignments due on this week and was not well for the past few days |
@@ -44,7 +44,7 @@
 
 | Name | What have you completed since the last stand-up| What do you plan to do until the next stand-up | Is there anything blocking you? |
 |------------|------------|---------------|---------------|
-| Aden | Finished domain and database model. | setting up components for frontend and backend | 
+| Aden | Finished domain and database model. | setting up components for frontend and backend | Other demands from university and personal life |
 | Arja |  | looked at the firebase authentication stuff, but generally creating the forms for signing, updating and deleting |  |
 | Fahim | Building draft of the home page using HTML, CSS & React | working on the pages like home, transaction history, etc | Assignments and MST from different subjects |
 | Razeen |  |  |  |
@@ -54,7 +54,7 @@
 
 | Name | What have you completed since the last stand-up| What do you plan to do until the next stand-up | Is there anything blocking you? |
 |------------|------------|---------------|---------------|
-| Aden |  |  | 
+| Aden | Finished setting up the new framework (Remix) and implemented authentication, transferring between accounts, and 'Pay Someone'. | Implement credit card repayments and user contacts. | Other demands from university and personal life |
 | Arja |  |  |  |
 | Fahim |  |  |  |
 | Razeen |  |  |  |
