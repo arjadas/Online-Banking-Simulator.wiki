@@ -12,12 +12,12 @@
 
 **[Artefacts](https://github.com/arjadas/Online-Banking-Simulator/wiki/Artefacts)**
 
-- Requirements
+- [Requirements](https://github.com/arjadas/Online-Banking-Simulator/wiki/Artefacts#requirements)
   - [User Story](https://github.com/arjadas/Online-Banking-Simulator/wiki/User-Story)
   - [Motivational Model](https://github.com/arjadas/Online-Banking-Simulator/wiki/Motivational-Model)
   - [Personas](https://github.com/arjadas/Online-Banking-Simulator/wiki/Personas)
 
-- Design
+- [Design](https://github.com/arjadas/Online-Banking-Simulator/wiki/Artefacts#design)
   - [System Architecture](https://github.com/arjadas/Online-Banking-Simulator/wiki/System-Architecture)
   - [Database Models](https://github.com/arjadas/Online-Banking-Simulator/wiki/Database-Models)
   - [Process Diagram](https://github.com/arjadas/Online-Banking-Simulator/wiki/Process-Diagram)
@@ -33,7 +33,7 @@
 
 **[Agile Ceremonies](https://github.com/arjadas/Online-Banking-Simulator/wiki/Agile-Ceremonies)**
 
-- Stand-Ups
+- [Stand-Ups](https://github.com/arjadas/Online-Banking-Simulator/wiki/Agile-Ceremonies#stand-ups)
   - [09-08-2024](https://github.com/arjadas/Online-Banking-Simulator/wiki/Stand%E2%80%90up-Meeting-09%E2%80%9008%E2%80%902024)
   - [16-08-2024](https://github.com/arjadas/Online-Banking-Simulator/wiki/Stand%E2%80%90up-Meeting-16%E2%80%9008%E2%80%902024)
   - [23-08-2024](https://github.com/arjadas/Online-Banking-Simulator/wiki/Stand%E2%80%90up-Meeting-23%E2%80%9008%E2%80%902024)
@@ -42,21 +42,21 @@
   - [13-09-2024](https://github.com/arjadas/Online-Banking-Simulator/wiki/Stand%E2%80%90up-Meeting-13%E2%80%9009%E2%80%902024)
   - [20-09-2024](https://github.com/arjadas/Online-Banking-Simulator/wiki/Stand%E2%80%90up-Meeting-20%E2%80%9009%E2%80%902024)
 
-- Sprints
+- [Sprints](https://github.com/arjadas/Online-Banking-Simulator/wiki/Agile-Ceremonies#sprints)
   - [Sprint 1](https://github.com/arjadas/Online-Banking-Simulator/wiki/Sprint-1)
 
-- Methods
+- [Methods](https://github.com/arjadas/Online-Banking-Simulator/wiki/Agile-Ceremonies#methods)
   - [Kanban](https://github.com/arjadas/Online-Banking-Simulator/wiki/Method-%E2%80%90-Kanban-Board)
 
 **[Meeting Log](https://github.com/arjadas/Online-Banking-Simulator/wiki/Meeting-Log)**
 
-- Client Meetings
+- [Client Meetings](https://github.com/arjadas/Online-Banking-Simulator/wiki/Meeting-Log#client-meetings)
   - [09-08-2024](https://github.com/arjadas/Online-Banking-Simulator/wiki/Client-Meeting-09%E2%80%9008%E2%80%902024)
   - [16-08-2024](https://github.com/arjadas/Online-Banking-Simulator/wiki/Client-Meeting-16%E2%80%9008%E2%80%902024)
   - [30-08-2024](https://github.com/arjadas/Online-Banking-Simulator/wiki/Client-Meeting-30%E2%80%9008%E2%80%902024)
   - [20-09-2024](https://github.com/arjadas/Online-Banking-Simulator/wiki/Client-Meeting-20%E2%80%9009%E2%80%902024)
 
-- Team Meetings
+- [Team Meetings](https://github.com/arjadas/Online-Banking-Simulator/wiki/Meeting-Log#team-meetings)
   - [07-08-2024](https://github.com/arjadas/Online-Banking-Simulator/wiki/Team-Meeting-07%E2%80%9008%E2%80%902024)
   - [18-08-2024](https://github.com/arjadas/Online-Banking-Simulator/wiki/Team-Meeting-18%E2%80%9008%E2%80%902024)
   - [21-08-2024](https://github.com/arjadas/Online-Banking-Simulator/wiki/Team-Meeting-21%E2%80%9008%E2%80%902024)
@@ -64,7 +64,7 @@
   - [12-09-2024](https://github.com/arjadas/Online-Banking-Simulator/wiki/Team-Meeting-12%E2%80%9009%E2%80%902024)
   - [19-09-2024](https://github.com/arjadas/Online-Banking-Simulator/wiki/Team-Meeting-19%E2%80%9009%E2%80%902024)
 
-- Mini meetings
+- [Mini meetings](https://github.com/arjadas/Online-Banking-Simulator/wiki/Meeting-Log#mini-meetings)
   - [22-09-2024](https://github.com/arjadas/Online-Banking-Simulator/wiki/Mini-Meeting-22%E2%80%9009%E2%80%902024)
 
 
