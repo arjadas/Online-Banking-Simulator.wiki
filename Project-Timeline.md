@@ -1,0 +1,1 @@
+The project is structured in sprints, with the goal of completing all key features and deliverables by week 12. Regular updates will be provided to the client to ensure alignment with their expectations.
