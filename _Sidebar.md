@@ -6,6 +6,10 @@
   - Key Features
   - Project Timeline
 
+- Client Details
+
+- Team Details
+
 **Agile Ceremonies**
 
 - Stand-Ups
