@@ -23,6 +23,14 @@
   - [Process Diagram](https://github.com/arjadas/Online-Banking-Simulator/wiki/Process-Diagram)
   - [Web Interface / UI](https://github.com/arjadas/Online-Banking-Simulator/wiki/Web-Interface---UI)
 
+**[Process](https://github.com/arjadas/Online-Banking-Simulator/wiki/Process)**
+
+- [Team Structure](https://github.com/arjadas/Online-Banking-Simulator/wiki/Team-Structure)
+- [Team Decision Making](https://github.com/arjadas/Online-Banking-Simulator/wiki/Team-Decision-Making)
+- [Team Internal Communication](https://github.com/arjadas/Online-Banking-Simulator/wiki/Team-Internal-Communication)
+- [Communication with Client](https://github.com/arjadas/Online-Banking-Simulator/wiki/Communication-with-Client)
+- [Tools](https://github.com/arjadas/Online-Banking-Simulator/wiki/Tools)
+
 **[Agile Ceremonies](https://github.com/arjadas/Online-Banking-Simulator/wiki/Agile-Ceremonies)**
 
 - Stand-Ups
@@ -59,12 +67,6 @@
 - Mini meetings
   - [22-09-2024](https://github.com/arjadas/Online-Banking-Simulator/wiki/Mini-Meeting-22%E2%80%9009%E2%80%902024)
 
-**[Process](https://github.com/arjadas/Online-Banking-Simulator/wiki/Process)**
 
-- [Team Structure](https://github.com/arjadas/Online-Banking-Simulator/wiki/Team-Structure)
-- [Team Decision Making](https://github.com/arjadas/Online-Banking-Simulator/wiki/Team-Decision-Making)
-- [Team Internal Communication](https://github.com/arjadas/Online-Banking-Simulator/wiki/Team-Internal-Communication)
-- [Communication with Client](https://github.com/arjadas/Online-Banking-Simulator/wiki/Communication-with-Client)
-- [Tools](https://github.com/arjadas/Online-Banking-Simulator/wiki/Tools)
 
 
