@@ -11,7 +11,8 @@
 
 # Meeting details
 
-**Meeting Duration** - 15 minutes
+**Meeting Duration**
+- 15 minutes
 
 **Agenda:**
 - Project Introduction by the Client
