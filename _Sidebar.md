@@ -10,6 +10,19 @@
 
 - [Team Details](https://github.com/arjadas/Online-Banking-Simulator/wiki/Team-Details)
 
+**Artefacts**
+
+- Requirements
+  - User Story
+  - Motivational Model
+  - Personas
+
+- Design
+  - System Architecture
+  - Database Models
+  - Process Diagram
+  - Web Interface / UI
+
 **Agile Ceremonies**
 
 - Stand-Ups
@@ -25,20 +38,7 @@
   - [Sprint 1](https://github.com/arjadas/Online-Banking-Simulator/wiki/Sprint-1)
 
 - Methods
-  - Kanban
-
-**Artefacts**
-
-- Requirements
-  - User Story
-  - Motivational Model
-  - Personas
-
-- Design
-  - System Architecture
-  - Database Models
-  - Process Diagram
-  - Web Interface / UI
+  - [Kanban](https://github.com/arjadas/Online-Banking-Simulator/wiki/Method-%E2%80%90-Kanban-Board)
 
 **Meeting Log**
 
