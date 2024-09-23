@@ -10,7 +10,7 @@
 
 - [Team Details](https://github.com/arjadas/Online-Banking-Simulator/wiki/Team-Details)
 
-**Artefacts**
+**[Artefacts](https://github.com/arjadas/Online-Banking-Simulator/wiki/Artefacts)**
 
 - Requirements
   - [User Story](https://github.com/arjadas/Online-Banking-Simulator/wiki/User-Story)
