@@ -13,7 +13,7 @@
 **Agile Ceremonies**
 
 - Stand-Ups
-  - 9-08-2024
+  - [9-08-2024](https://github.com/arjadas/Online-Banking-Simulator/wiki/Stand-up-Meeting-09-08-2024)
   - 16-08-2024
   - 23-08-2024
   - 30-08-2024
