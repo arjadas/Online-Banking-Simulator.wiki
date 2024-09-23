@@ -1,10 +1,10 @@
 **Home**
 
 - Project Overview
- - Project Name
- - Objective
- - Key Features
- - Project Timeline
+  - Project Name
+  - Objective
+  - Key Features
+  - Project Timeline
 
 **Agile Ceremonies**
 
