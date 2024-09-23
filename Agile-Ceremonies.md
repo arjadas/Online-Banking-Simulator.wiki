@@ -1,4 +1,4 @@
-- Stand-Ups
+# Stand-Ups
   - [09-08-2024](https://github.com/arjadas/Online-Banking-Simulator/wiki/Stand%E2%80%90up-Meeting-09%E2%80%9008%E2%80%902024)
   - [16-08-2024](https://github.com/arjadas/Online-Banking-Simulator/wiki/Stand%E2%80%90up-Meeting-16%E2%80%9008%E2%80%902024)
   - [23-08-2024](https://github.com/arjadas/Online-Banking-Simulator/wiki/Stand%E2%80%90up-Meeting-23%E2%80%9008%E2%80%902024)
@@ -7,8 +7,8 @@
   - [13-09-2024](https://github.com/arjadas/Online-Banking-Simulator/wiki/Stand%E2%80%90up-Meeting-13%E2%80%9009%E2%80%902024)
   - [20-09-2024](https://github.com/arjadas/Online-Banking-Simulator/wiki/Stand%E2%80%90up-Meeting-20%E2%80%9009%E2%80%902024)
 
-- Sprints
+# Sprints
   - [Sprint 1](https://github.com/arjadas/Online-Banking-Simulator/wiki/Sprint-1)
 
-- Methods
+# Methods
   - [Kanban](https://github.com/arjadas/Online-Banking-Simulator/wiki/Method-%E2%80%90-Kanban-Board)
