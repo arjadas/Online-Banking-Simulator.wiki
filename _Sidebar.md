@@ -22,4 +22,41 @@
 - Methods
   - Kanban
 
+**Artefacts**
+
+- Requirements
+  - User Story
+  - Motivational Model
+  - Personas
+
+- Design
+  - System Architecture
+  - Database Models
+  - Process Diagram
+  - Web Interface / UI
+
+**Meeting Log**
+
+- Client Meetings
+  - 09-08-2024
+  - 16-08-2024
+  - 30-08-2024
+
+- Team Meetings
+  - 07-08-2024
+  - 18-08-2024
+  - 21-08-2024
+  - 29-08-2024
+
+- One-to-one meetings
+  - 22-09-2024
+
+**Process**
+
+- Team Structure
+- Team Decision Making
+- Team Internal Communication
+- Communication with Client
+- Tools
+
 
