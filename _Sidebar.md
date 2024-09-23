@@ -59,12 +59,12 @@
 - Mini meetings
   - [22-09-2024](https://github.com/arjadas/Online-Banking-Simulator/wiki/Mini-Meeting-22%E2%80%9009%E2%80%902024)
 
-**Process**
+**[Process](https://github.com/arjadas/Online-Banking-Simulator/wiki/Process)**
 
-- Team Structure
-- Team Decision Making
-- Team Internal Communication
-- Communication with Client
-- Tools
+- [Team Structure](https://github.com/arjadas/Online-Banking-Simulator/wiki/Team-Structure)
+- [Team Decision Making](https://github.com/arjadas/Online-Banking-Simulator/wiki/Team-Decision-Making)
+- [Team Internal Communication](https://github.com/arjadas/Online-Banking-Simulator/wiki/Team-Internal-Communication)
+- [Communication with Client](https://github.com/arjadas/Online-Banking-Simulator/wiki/Communication-with-Client)
+- [Tools](https://github.com/arjadas/Online-Banking-Simulator/wiki/Tools)
 
 
