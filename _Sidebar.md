@@ -22,7 +22,7 @@
   - [20-09-2024](https://github.com/arjadas/Online-Banking-Simulator/wiki/Stand%E2%80%90up-Meeting-20%E2%80%9009%E2%80%902024)
 
 - Sprints
-  - Sprint 1
+  - [Sprint 1](https://github.com/arjadas/Online-Banking-Simulator/wiki/Sprint-1)
 
 - Methods
   - Kanban
