@@ -1,0 +1,6 @@
+- Regular meetings to discuss progress and feedback, assigned tasks, and address any issues.
+- Regular stand-ups to provide quick updates on individual progress and plans.
+- Communication is maintained through messaging platforms such as Teams.
+- Continuous collaboration on the project's GitHub repository.
+
+Please find details of the team meetings [here](https://github.com/arjadas/Online-Banking-Simulator/wiki/Meeting-Log#team-meetings).
