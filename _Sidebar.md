@@ -40,7 +40,7 @@
 - Methods
   - [Kanban](https://github.com/arjadas/Online-Banking-Simulator/wiki/Method-%E2%80%90-Kanban-Board)
 
-**Meeting Log**
+**[Meeting Log](https://github.com/arjadas/Online-Banking-Simulator/wiki/Meeting-Log)**
 
 - Client Meetings
   - [09-08-2024](https://github.com/arjadas/Online-Banking-Simulator/wiki/Client-Meeting-09%E2%80%9008%E2%80%902024)
