@@ -8,7 +8,7 @@
 
 # Meeting Details
 
-**Meeting Duration**
+**Meeting Duration:**
 - 1 hour 40 minutes
 
 **Agenda:**
