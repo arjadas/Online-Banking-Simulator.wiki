@@ -1,1 +1,0 @@
-**Welcome to Online Banking Simulator Git Wiki!**
