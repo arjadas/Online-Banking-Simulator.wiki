@@ -14,4 +14,4 @@
 | Arja |  |  |  |
 | Fahim |  |  |  |
 | Razeen |  |  |  |
-| Tharathep |  |  |  |
+| Tharathep | Learn about the new framework and the current implementation of the app | Keep on learning about the new framework and some front-end | Personal commitments and other assignments |
