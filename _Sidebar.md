@@ -10,6 +10,19 @@
 
 - [Team Details](https://github.com/arjadas/Online-Banking-Simulator/wiki/Team-Details)
 
+**[Process](https://github.com/arjadas/Online-Banking-Simulator/wiki/Process)**
+
+- [Team Structure](https://github.com/arjadas/Online-Banking-Simulator/wiki/Team-Structure)
+- [Team Decision Making](https://github.com/arjadas/Online-Banking-Simulator/wiki/Team-Decision-Making)
+- [Team Internal Communication](https://github.com/arjadas/Online-Banking-Simulator/wiki/Team-Internal-Communication)
+- [Communication with Client](https://github.com/arjadas/Online-Banking-Simulator/wiki/Communication-with-Client)
+- [Tools](https://github.com/arjadas/Online-Banking-Simulator/wiki/Tools)
+
+**[Maintenance / Updates](https://github.com/arjadas/Online-Banking-Simulator/wiki/Maintenance)**
+- [Framework](https://github.com/arjadas/Online-Banking-Simulator/wiki/Maintenance#changed-framework-from-redwoodjs-to-remix)
+- [Database](https://github.com/arjadas/Online-Banking-Simulator/wiki/Maintenance#changed-database-from-neon-to-xata)
+- [UI](https://github.com/arjadas/Online-Banking-Simulator/wiki/Maintenance#updated-ui-by-changing-background-colour)
+
 **[Artefacts](https://github.com/arjadas/Online-Banking-Simulator/wiki/Artefacts)**
 
 - [Requirements](https://github.com/arjadas/Online-Banking-Simulator/wiki/Artefacts#requirements)
@@ -29,19 +42,6 @@
   - Deployment
   - Testing
   - Code Repository
-
-**[Process](https://github.com/arjadas/Online-Banking-Simulator/wiki/Process)**
-
-- [Team Structure](https://github.com/arjadas/Online-Banking-Simulator/wiki/Team-Structure)
-- [Team Decision Making](https://github.com/arjadas/Online-Banking-Simulator/wiki/Team-Decision-Making)
-- [Team Internal Communication](https://github.com/arjadas/Online-Banking-Simulator/wiki/Team-Internal-Communication)
-- [Communication with Client](https://github.com/arjadas/Online-Banking-Simulator/wiki/Communication-with-Client)
-- [Tools](https://github.com/arjadas/Online-Banking-Simulator/wiki/Tools)
-
-**[Maintenance / Updates](https://github.com/arjadas/Online-Banking-Simulator/wiki/Maintenance)**
-- [Framework](https://github.com/arjadas/Online-Banking-Simulator/wiki/Maintenance#changed-framework-from-redwoodjs-to-remix)
-- [Database](https://github.com/arjadas/Online-Banking-Simulator/wiki/Maintenance#changed-database-from-neon-to-xata)
-- [UI](https://github.com/arjadas/Online-Banking-Simulator/wiki/Maintenance#updated-ui-by-changing-background-colour)
 
 **[Agile Ceremonies](https://github.com/arjadas/Online-Banking-Simulator/wiki/Agile-Ceremonies)**
 
