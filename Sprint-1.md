@@ -51,7 +51,7 @@ Week 5 | Create Use Case Diagram | Medium | Tharathep | Completed
 Week 6 | Design Web Interface / UI in Figma | Large | Tharathep, Fahim, Razeen | Completed
   | Create Process Model | Medium | Tharathep | Completed
   | Design Database Model | Large | Arja, Aden | Completed
-  | Continue learning tech stack meanwhile | Ongoing | Entire Team | Ongoing
+  | Continue learning tech stack meanwhile | Ongoing | Entire Team | Ongoing
 
 
 # Review and Retrospects
