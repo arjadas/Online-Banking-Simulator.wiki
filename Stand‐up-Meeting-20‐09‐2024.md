@@ -10,7 +10,7 @@
 
 | Name | What have you completed since the last stand-up| What do you plan to do until the next stand-up | Is there anything blocking you? |
 |------------|------------|---------------|---------------|
-| Aden |  |  |  |
+| Aden | Fixed many bugs and deployed the app on Cloudflare pages. |  Implement credit card repayments and user contacts.  | Other demands from university and personal life. |
 | Arja |  |  |  |
 | Fahim |  |  |  |
 | Razeen |finished paysomeone page  |need to make changes to some of the UI based on team decision(mainly aesthetic reasons) | completely stressed, eagerly waiting for the mid sem break  |
