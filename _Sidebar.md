@@ -44,6 +44,8 @@
 
 - [Sprints](https://github.com/arjadas/Online-Banking-Simulator/wiki/Agile-Ceremonies#sprints)
   - [Sprint 1](https://github.com/arjadas/Online-Banking-Simulator/wiki/Sprint-1)
+    - [Meeting 10-08-2024](https://github.com/arjadas/Online-Banking-Simulator/wiki/Sprint-1#planning)
+    - [Meeting 01-09-2024](https://github.com/arjadas/Online-Banking-Simulator/wiki/Sprint-1#review-and-retrospects)
 
 - [Methods](https://github.com/arjadas/Online-Banking-Simulator/wiki/Agile-Ceremonies#methods)
   - [Kanban](https://github.com/arjadas/Online-Banking-Simulator/wiki/Method-%E2%80%90-Kanban-Board)
