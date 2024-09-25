@@ -5,7 +5,8 @@ We are continuing to use React, Jest, Storybook, Geist, Redux (although with a r
 
 We are still planning to use NocoDB for an admin dashboard, although if it doesn't provide us with the customizability we desire we may use an admin console template from Vercel. We may deploy this on either Vercel (for integration with the template), Cloudflare (for consistency with the Remix app deployment) or Firebase App Hosting (for its ability to host long-running Next.js or Angular apps with generous limits).
 
-See below for a system architecture diagram
+See below for a system architecture diagram. As you can see, it is much more simple and less elaborate than the old RedwoodJs system architecture diagram.
+
 ![Architecural Design drawio](https://github.com/user-attachments/assets/7fb0083e-b7eb-477d-900c-00a33a0130b4)
 iagram:
 
