@@ -69,6 +69,10 @@
 - [Mini meetings](https://github.com/arjadas/Online-Banking-Simulator/wiki/Meeting-Log#mini-meetings)
   - [22-09-2024](https://github.com/arjadas/Online-Banking-Simulator/wiki/Mini-Meeting-22%E2%80%9009%E2%80%902024)
 
+- Code
+  - Coding Conventions
+  - Deployment
+  - Testing
+  - Code Repository
 
-
-
+- [Maintenance / Updates](https://github.com/arjadas/Online-Banking-Simulator/wiki/Maintenance)
