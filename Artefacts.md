@@ -14,4 +14,4 @@
   - Coding Conventions
   - Deployment
   - Testing
-  - Code Repository
+  - [Code Repository](https://github.com/arjadas/Online-Banking-Simulator/wiki/Code-Repository)
