@@ -38,6 +38,11 @@
 - [Communication with Client](https://github.com/arjadas/Online-Banking-Simulator/wiki/Communication-with-Client)
 - [Tools](https://github.com/arjadas/Online-Banking-Simulator/wiki/Tools)
 
+**[Maintenance / Updates](https://github.com/arjadas/Online-Banking-Simulator/wiki/Maintenance)**
+- [Framework](https://github.com/arjadas/Online-Banking-Simulator/wiki/Maintenance#changed-framework-from-redwoodjs-to-remix)
+- [Database](https://github.com/arjadas/Online-Banking-Simulator/wiki/Maintenance#changed-database-from-neon-to-xata)
+- [UI](https://github.com/arjadas/Online-Banking-Simulator/wiki/Maintenance#updated-ui-by-changing-background-colour)
+
 **[Agile Ceremonies](https://github.com/arjadas/Online-Banking-Simulator/wiki/Agile-Ceremonies)**
 
 - [Stand-Ups](https://github.com/arjadas/Online-Banking-Simulator/wiki/Agile-Ceremonies#stand-ups)
@@ -75,8 +80,3 @@
 
 - [Mini meetings](https://github.com/arjadas/Online-Banking-Simulator/wiki/Meeting-Log#mini-meetings)
   - [22-09-2024](https://github.com/arjadas/Online-Banking-Simulator/wiki/Mini-Meeting-22%E2%80%9009%E2%80%902024)
-
-- [Maintenance / Updates](https://github.com/arjadas/Online-Banking-Simulator/wiki/Maintenance)
-  - [Framework](https://github.com/arjadas/Online-Banking-Simulator/wiki/Maintenance#changed-framework-from-redwoodjs-to-remix)
-  - [Database](https://github.com/arjadas/Online-Banking-Simulator/wiki/Maintenance#changed-database-from-neon-to-xata)
-  - [UI](https://github.com/arjadas/Online-Banking-Simulator/wiki/Maintenance#updated-ui-by-changing-background-colour)
