@@ -38,10 +38,10 @@
   - [Web Interface / UI](https://github.com/arjadas/Online-Banking-Simulator/wiki/Web-Interface---UI)
 
 - [Code](https://github.com/arjadas/Online-Banking-Simulator/wiki/Artefacts#code)
-  - Coding Conventions
-  - Deployment
-  - Testing
-  - Code Repository
+  - [Coding Conventions](https://github.com/arjadas/Online-Banking-Simulator/wiki/Coding-Conventions)
+  - [Deployment](https://github.com/arjadas/Online-Banking-Simulator/wiki/Deployment)
+  - [Testing](https://github.com/arjadas/Online-Banking-Simulator/wiki/Testing)
+  - [Code Repository](https://github.com/arjadas/Online-Banking-Simulator/wiki/Code-Repository)
 
 **[Agile Ceremonies](https://github.com/arjadas/Online-Banking-Simulator/wiki/Agile-Ceremonies)**
 
