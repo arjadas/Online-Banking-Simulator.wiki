@@ -1,3 +1,5 @@
+Here are some of the tests we have thought of so far. In future, we aim to do more tests.
+
 # Functional Testing
 
 - User Authentication:
@@ -37,3 +39,8 @@
 - Data Protection:
   - Ensured sensitive information, such as passwords and personal details, is encrypted using Firebase authentication.
   - **Needs to be done** - Test for vulnerabilities like SQL injection.
+
+# Performance Testing
+
+- Load and Stress Testing:
+  - Currently, the webapp loads a bit slowly due to a limitation from the database we are using. We are planning to migrate to a new database which will have faster response time.
