@@ -1,12 +1,13 @@
-![Home](https://github.com/user-attachments/assets/8ffc0562-352b-40e3-ae9d-da7da9ccff9a)
+![Home](https://github.com/user-attachments/assets/6a20df11-c0bc-483c-ada7-c4858bcee6f6)
 
-![PayMenu](https://github.com/user-attachments/assets/285057ef-ab59-4b80-91f4-bfefd64edf90)
+![Menu](https://github.com/user-attachments/assets/c0ae32c4-6af3-423a-8f8f-80c2f7eedc56)
 
-![RecurringPayment](https://github.com/user-attachments/assets/9ef510f1-d9bc-474e-a0e7-c523f2870769)
+![Cards](https://github.com/user-attachments/assets/dcb9b6ac-628b-4a09-b54a-999c796ba556)
 
-![TransactionHistory](https://github.com/user-attachments/assets/7639263e-34d2-4fd5-bde0-b808ba625ec8)
+![Trasaction History](https://github.com/user-attachments/assets/227d67ce-9a76-4b69-86e5-efefd793fc9c)
 
-![image](https://github.com/user-attachments/assets/394c9eec-e8e2-4e03-9aef-023c395e0820)
+![All Pages](https://github.com/user-attachments/assets/c57dd9c2-f481-4537-9e2c-a44aa24ab8c5)
+
 Figma link: https://www.figma.com/design/d5msRmpVo8s1rLDC15AfUc/OnlineBanking?node-id=0-1&t=cC9z80Lko8wOediI-1
 
 Design Goal:
