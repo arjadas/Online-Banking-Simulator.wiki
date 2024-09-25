@@ -13,5 +13,5 @@
 | Aden | Finished setting up the new framework (Remix) and implemented authentication, transferring between accounts, and 'Pay Someone'. | Implement credit card repayments and user contacts. | Other demands from university and personal life |
 | Arja |  |  |  |
 | Fahim |  |  |  |
-| Razeen |  |  |  |
+| Razeen | learn about redux toolkit and finished the signup page started working on the paysomeone page|need to finish the paysomeone page  | relly feeling less motivated and a bit streesed out  |
 | Tharathep | Learn about the new framework and the current implementation of the app | Keep on learning about the new framework and some front-end | Personal commitments and other assignments |
