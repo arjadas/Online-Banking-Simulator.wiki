@@ -8,4 +8,4 @@
 - Collaboration and Version Control: GitHub
 - Documentation: Git Wiki
 - Communication: Teams, Zoom
-- Project Management: Git Project [https://github.com/users/arjadas/projects/1](https://github.com/users/arjadas/projects/1)
+- Project Management: Git Project [Find link here](https://github.com/arjadas/Online-Banking-Simulator/wiki/Method-%E2%80%90-Kanban-Board)
