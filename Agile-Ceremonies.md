@@ -1,3 +1,5 @@
+We have weekly standup meetings, with sprints for several development stages.
+
 # Stand-Ups
   - [09-08-2024](https://github.com/arjadas/Online-Banking-Simulator/wiki/Stand%E2%80%90up-Meeting-09%E2%80%9008%E2%80%902024)
   - [16-08-2024](https://github.com/arjadas/Online-Banking-Simulator/wiki/Stand%E2%80%90up-Meeting-16%E2%80%9008%E2%80%902024)
