@@ -14,4 +14,4 @@
 | Arja |  |  |  |
 | Fahim |  |  |  |
 | Razeen |  |  |  |
-| Tharathep |  |  |  |
+| Tharathep | Prepared and update prototype for meeting with the client based on last meeting's suggestions and requirements | Implement the Card Section on the banking app | Personal Commitment and other assignments |
