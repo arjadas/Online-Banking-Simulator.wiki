@@ -43,4 +43,14 @@ Here are some of the tests we have thought of so far. In future, we aim to do mo
 # Performance Testing
 
 - Load and Stress Testing:
-  - Currently, the webapp loads a bit slowly due to a limitation from the database we are using. We are planning to migrate to a new database which will have faster response time.
+  - Currently, some queries are not cached, which affects the loading time of pages and routing after data is sent to the server through an Action function. We plan to stress test our web app after implementing query caching and invalidation, managed through Prisma Accelerate.
+
+# Testing Frameworks
+
+We will utilize Jest to test our business logic and Storybook to test our components. Jest will enable us to write unit and integration tests, ensuring that each piece of functionality works as expected in isolation. We plan to create comprehensive test cases for all critical functions, covering edge cases and expected failures to bolster our code reliability. Additionally, we will use Jest's mocking capabilities to simulate various scenarios, allowing us to test components and services without relying on external dependencies.
+
+For UI component testing, Storybook will provide a dedicated environment to develop and showcase individual components in isolation. This will not only facilitate visual testing but also allow us to verify the behaviour of components under different states and properties. By integrating Storybook with accessibility testing tools, we can ensure our UI is usable by all individuals, adhering to web content accessibility guidelines. This is especially important considering our target audience, seniors.
+
+In addition to Jest and Storybook, time-permitting we may explore using Cypress for end-to-end testing. This will help us simulate user interactions in the browser and verify the overall application flow, ensuring all parts of the app work together seamlessly.
+
+Moving forward, we'll commence automating these tests in our CI/CD pipeline, by setting up appropriate GitHub Actions, to catch issues early in each feature's development cycle.
