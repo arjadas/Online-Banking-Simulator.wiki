@@ -11,7 +11,7 @@
   - [Web Interface / UI](https://github.com/arjadas/Online-Banking-Simulator/wiki/Web-Interface---UI)
 
 # Code
-  - Coding Conventions
-  - Deployment
-  - Testing
+  - [Coding Conventions](https://github.com/arjadas/Online-Banking-Simulator/wiki/Coding-Conventions)
+  - [Deployment](https://github.com/arjadas/Online-Banking-Simulator/wiki/Deployment)
+  - [Testing](https://github.com/arjadas/Online-Banking-Simulator/wiki/Testing)
   - [Code Repository](https://github.com/arjadas/Online-Banking-Simulator/wiki/Code-Repository)
