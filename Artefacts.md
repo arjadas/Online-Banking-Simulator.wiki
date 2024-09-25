@@ -4,7 +4,8 @@
   - [Personas](https://github.com/arjadas/Online-Banking-Simulator/wiki/Personas)
 
 # Design
-  - [System Architecture](https://github.com/arjadas/Online-Banking-Simulator/wiki/System-Architecture)
+  - [System Architecture - NEW](https://github.com/arjadas/Online-Banking-Simulator/wiki/System-Architecture-(NEW))
+  - [System Architecture - OLD](https://github.com/arjadas/Online-Banking-Simulator/wiki/System-Architecture-(OLD))
   - [Database Models](https://github.com/arjadas/Online-Banking-Simulator/wiki/Database-Models)
   - [Process Diagram](https://github.com/arjadas/Online-Banking-Simulator/wiki/Process-Diagram)
   - [Web Interface / UI](https://github.com/arjadas/Online-Banking-Simulator/wiki/Web-Interface---UI)
