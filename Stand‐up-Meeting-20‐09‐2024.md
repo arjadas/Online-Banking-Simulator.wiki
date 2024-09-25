@@ -13,5 +13,5 @@
 | Aden |  |  |  |
 | Arja |  |  |  |
 | Fahim |  |  |  |
-| Razeen |  |  |  |
+| Razeen |finished paysomeone page  |need to make changes to some of the UI based on team decision(mainly aesthetic reasons) | completely stressed waiting for the mid sem break  |
 | Tharathep | Prepared and update prototype for meeting with the client based on last meeting's suggestions and requirements | Implement the Card Section on the banking app | Personal Commitment and other assignments |
