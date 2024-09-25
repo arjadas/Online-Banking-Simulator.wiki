@@ -1,12 +1,12 @@
 Please see https://github.com/arjadas/Online-Banking-Simulator/wiki/Maintenance for an outline of why we switched frameworks from RedwoodJs to Remix.
 Please see https://github.com/arjadas/Online-Banking-Simulator/wiki/Deployment for an outline of our new database deployment strategy.
 
-We are continuing to use React, Jest, Storybook, Geist, Redux (although with a reduced reliance on it), Prisma, and Firebase Authentication. We decided to abandon using Docker because by switching to an SSR app on Edge functions, it's more difficult to containerize but there is also a reduced need to containerize. There is a reduced need to containerize also because we are just a small team that can develop in production since no one is relying on our app (yet), and we are using a DaaS which also cannot be simulated in a container easily. Specifically, we can develop on the production database, although both Neon and Xata support database branching for the purpose of not developing in production for a more acceptable imitation of CI/CD.
+We are continuing to use React, Jest, Storybook, Geist, Redux (although with a reduced reliance on it), Prisma, and Firebase Authentication. We decided to abandon using Docker, because by switching to an SSR app on Edge functions, it's more difficult to containerize but there is also a reduced need to containerize. There is a reduced need to containerize also because we are just a small team that can develop in production since no one is relying on our app (yet), and we are using a DaaS which also cannot be simulated in a container easily. Specifically, we can develop on the production database, although both Neon and Xata support database branching for the purpose of not developing in production for a more acceptable imitation of CI/CD.
 
 We are still planning to use NocoDB for an admin dashboard, although if it doesn't provide us with the customizability we desire we may use an admin console template from Vercel. We may deploy this on either Vercel (for integration with the template), Cloudflare (for consistency with the Remix app deployment) or Firebase App Hosting (for its ability to host long-running Next.js or Angular apps with generous limits).
 
 See below for a system architecture diagram. As you can see, it is much more simple and less elaborate than the old RedwoodJs system architecture diagram.
 
-![Architecural Design drawio](https://github.com/user-attachments/assets/7fb0083e-b7eb-477d-900c-00a33a0130b4)
+![Architecural Design drawio (1)](https://github.com/user-attachments/assets/713bf3e1-aa15-4592-9353-a5f1d02732ea)
 
 
