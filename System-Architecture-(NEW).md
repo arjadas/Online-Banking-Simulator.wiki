@@ -8,5 +8,5 @@ We are still planning to use NocoDB for an admin dashboard, although if it doesn
 See below for a system architecture diagram. As you can see, it is much more simple and less elaborate than the old RedwoodJs system architecture diagram.
 
 ![Architecural Design drawio](https://github.com/user-attachments/assets/7fb0083e-b7eb-477d-900c-00a33a0130b4)
-iagram:
+
 
