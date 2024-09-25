@@ -1,1 +1,9 @@
-Aden put in your new diagram and maybe a bit of explanation, you can mention most stuff remains same if that's the case.
+Please see https://github.com/arjadas/Online-Banking-Simulator/wiki/Maintenance for an outline of why we switched frameworks from RedwoodJs to Remix.
+Please see https://github.com/arjadas/Online-Banking-Simulator/wiki/Deployment for an outline of our new database deployment strategy.
+
+We are continuing to use React, Jest, Storybook, Geist, Redux (although with a reduced reliance on it), Prisma, and Firebase Authentication. We decided to abandon using Docker because by switching to an SSR app on Edge functions, it's more difficult to containerize but there is also a reduce need to containerize. There is a reduced need to containerize also because we are just a small team that can develop in production since no one is relying on our app (yet), and we are using a DaaS which also cannot be simulated in a container easily. Specifically, we can develop on the production database, although both Neon and Xata support database branching for the purpose of not developing in production for a more acceptable imitation of CI/CD.
+
+See below for a system architecture diagram
+![Architecural Design drawio](https://github.com/user-attachments/assets/7fb0083e-b7eb-477d-900c-00a33a0130b4)
+iagram:
+
