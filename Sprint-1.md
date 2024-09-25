@@ -8,7 +8,7 @@
 
 # Planning 
 
-- Meeting Date: // Date
+- Meeting Date: 10-08-2024
 
 - Attendees:
   - Aden Diamond
@@ -56,7 +56,7 @@ Week 6 | Design Web Interface / UI in Figma | Large | Tharathep, Fahim, Razeen |
 
 # Review and Retrospects
 
-- Meeting Date: // Date
+- Meeting Date: 01-09-2024
 
 - Attendees:
   - Aden Diamond
