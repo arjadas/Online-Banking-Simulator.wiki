@@ -1,8 +1,23 @@
-**Overview**
+# Overview
 
-- **Duration**: 3 weeks (Week 4, 5 & 6)
+- Duration: 3 weeks (Week 4, 5 & 6)
 
-**Sprint Planning**
+- Goals:
+  - Establish project foundation with initial personas, user stories, and architecture.
+  - Develop key design artifacts and technical architecture diagrams to support project implementation.
+
+# Planning 
+
+- Meeting Date: // Date
+
+- Attendees:
+  - Aden Diamond
+  - Arja Das
+  - Fahim Faysal
+  - Razeen Asief
+  - Tharathep Chaiwanichkul
+
+**Plan**
 
 - Week 4
   - Develop detailed personas to represent common user types.
@@ -23,38 +38,49 @@
 
 **Estimation**
 
-Week | Task | Size Estimation | Assigned To
--- | -- | -- | --
-Week 4 | Develop User Personas | Large | Fahim, Aden
-  | Create User Stories | Large | Arja, Tharathep
-  | Initial commit to GitHub | Medium | Arja
-  | Continue learning tech stack: | Ongoing | Entire Team
-  |   |   |  
-Week 5 | Create Use Case Diagram | Medium | Tharathep
-  | Design Architecture Diagram | Large | Arja, Aden
-  | Develop Motivational Model | Medium | Razeen
-  | Continue learning tech stack meanwhile: | Ongoing | Entire Team
-  |   |   |  
-Week 6 | Design Web Interface / UI in Figma | Large | Tharathep, Fahim, Razeen
-  | Create Process Model | Medium | Tharathep
-  | Design Database Model | Large | Arja, Aden
-  | Continue learning tech stack meanwhile: | Ongoing | Entire Team
+Week | Task | Size Estimation | Assigned To | Status
+-- | -- | -- | -- | --
+Week 4 | Develop User Personas | Large | Fahim, Aden | Completed
+  | Create User Stories | Large | Arja, Tharathep | Completed
+  | Initial commit to GitHub | Medium | Arja | Completed
+  | Continue learning tech stack | Ongoing | Entire Team | Ongoing
+Week 5 | Create Use Case Diagram | Medium | Tharathep | Completed
+  | Design Architecture Diagram | Large | Arja, Aden | Completed
+  | Develop Motivational Model | Medium | Razeen | Completed
+  | Continue learning tech stack meanwhile | Ongoing | Entire Team | Ongoing
+Week 6 | Design Web Interface / UI in Figma | Large | Tharathep, Fahim, Razeen | Completed
+  | Create Process Model | Medium | Tharathep | Completed
+  | Design Database Model | Large | Arja, Aden | Completed
+  | Continue learning tech stack meanwhile | Ongoing | Entire Team | Ongoing
 
-**Sprint Retrospective**
+
+# Review and Retrospects
+
+- Meeting Date: // Date
+
+- Attendees:
+  - Aden Diamond
+  - Arja Das
+  - Fahim Faysal
+  - Razeen Asief
+  - Tharathep Chaiwanichkul
+
+**Review**
+
+- Client was satisfied with the initial prototype of the product.
+- Client suggested to include a cards section which would display both ends of a card.
+
+**Retrospective**
 
 - What went well:
   - Team successfully completed all tasks by the end of week 6.
   - Effective collaboration and clear communication.
+  - Regular meetings kept the team aligned and focused on sprint goals.
 
 - What can be improved:
   - Balancing academic commitments with project work was challenging especially during peak time of the semester. Need better strategies for better time management.
   - Better clarity on expectations: User stories created initially was not in a preferred format. Needed to revamp to meet expectations.
 
-
-**Sprint Review**
-
-- Client was satisfied with the prototype of the product.
-- Client suggested to include a cards section which would display both ends of a card.
 
 **Notes**
 
@@ -64,3 +90,8 @@ Week 6 | Design Web Interface / UI in Figma | Large | Tharathep, Fahim, Razeen
 - The sprint duration was 3 weeks, beginning in week 4. We initially planned to start in week 3, but we were only confirmed about our project during that week. Hence, we only started exploring the possible tech we'll be using and getting to familiarise with it. Learning about them beforehand would help us deliver a good product, which caused a slight delay in starting the sprint.
 - We decided to keep the workload a bit lighter because all of us had major assignments in other subjects and some personal commitments. This approach ensured we all are in good terms and providing a good quality of work, rather than rushing and compromising on the quality, which would arise complications in future.
 
+
+Keep Doing | Stop Doing | Start Doing
+-- | -- | --
+Continue holding regular team meetings to discuss progress and blockers | Avoid delays in starting sprints | Prepare a backlog of tasks
+Maintain pair work and collaborative effort for tasks | Avoid committing tasks without clear prioritisation | Schedule mid-sprint check-ins
