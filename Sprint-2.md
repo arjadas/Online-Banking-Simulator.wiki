@@ -99,6 +99,9 @@ Week | Task Description | Size Estimation | Assigned To | Status
 - Regular team meetings, client meetings and stand-ups to keep the team aligned with project goals.
 - Review sessions to gather feedback and adjust any updates/improvements.
 - Need to be ready with backup plans for unexpected issues.
+- Some features couldn't be implemented and hence, not been added to the deployed website because of the database plaform issue.
+  - font size in the settings page.
+  - UI responsiveness of the login and signup.
 - Prioritise and allocate additional time for UI refinement and feedback integration.
 
 
