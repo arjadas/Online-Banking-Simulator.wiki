@@ -11,6 +11,8 @@
 
 - Meeting Date: 05-09-2024
 
+- Meeting Duration: 40 minutes
+
 - Attendees:
   - Aden Diamond
   - Arja Das
@@ -63,6 +65,8 @@ Week | Task Description | Size Estimation | Assigned To | Status
 # Review and Retrospects
 
 - Meeting Date: 24-09-2024
+
+- Meeting Duration: 35 minutes
 
 - Attendees:
   - Aden Diamond
