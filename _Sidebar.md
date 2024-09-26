@@ -20,7 +20,7 @@
 
 **[Maintenance / Updates](https://github.com/arjadas/Online-Banking-Simulator/wiki/Maintenance)**
 - [Framework](https://github.com/arjadas/Online-Banking-Simulator/wiki/Maintenance#changed-framework-from-redwoodjs-to-remix)
-- [Database](https://github.com/arjadas/Online-Banking-Simulator/wiki/Maintenance#changed-database-from-neon-to-xata)
+- [Database Platform](https://github.com/arjadas/Online-Banking-Simulator/wiki/Maintenance#changed-database-from-neon-to-xata)
 - [UI](https://github.com/arjadas/Online-Banking-Simulator/wiki/Maintenance#updated-ui-by-changing-background-colour)
 
 **[Artefacts](https://github.com/arjadas/Online-Banking-Simulator/wiki/Artefacts)**
