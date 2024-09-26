@@ -37,7 +37,7 @@
 
 **Next Steps:**
 
-Aden: Work on query invalidation.
-Arja: Monitor team members' environments to ensure smooth functionality.
-Tharathep: Continue working on UI components and Cards section as planned.
-Razeen & Fahim: Continue working on fixing the UI for their respective allocated pages.
+- **Aden**: Work on query invalidation.
+- **Arja**: Monitor team members' environments to ensure smooth functionality.
+- **Tharathep**: Continue working on UI components and Cards section as planned.
+- **Razeen & Fahim**: Continue working on fixing the UI for their respective allocated pages.
