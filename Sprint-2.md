@@ -41,6 +41,8 @@
   - Merge all branches into the dev branch, followed by merging into main for final deployment.
   - Final deployment of the app on the server and conduct some testing before the second progress review report deadline.
 
+**Estimation**
+
 Week | Task Description | Size Estimation | Assigned To | Status
 -- | -- | -- | -- | --
 7 | Set up backend components | Large | Aden | Completed
@@ -56,3 +58,49 @@ Week | Task Description | Size Estimation | Assigned To | Status
 9 | Finalize all preliminary features | Large | Entire Team | Completed
   | Code review & merge branches | Large | Arja, Aden | Ongoing
   | Final deployment and testing | Medium | Arja, Aden | Ongoing
+
+
+# Review and Retrospects
+
+- Meeting Date: 24-09-2024
+
+- Attendees:
+  - Aden Diamond
+  - Arja Das
+  - Fahim Faysal
+  - Razeen Asief
+  - Tharathep Chaiwanichkul
+
+**Review Summary**
+
+- Client was satisfied with the webapp UI and initial implementation of the features.
+- Client suggested addition of cards sections for both debit and credit cards with some transition animation.
+- Client also reminded us about the importance of font size and admin panel.
+
+**Retrospective**
+
+- What went well:
+  - Successfully deployed the initial version of the web app.
+  - Client appreciated the basic implementation of features.
+  - Regular brainstorming sessions led to improved UI and features.
+
+- What could be improved:
+  - Faced delays in deployment due to unexpected server issues. Need to allocate more buffer time for deployment in future sprints.
+  - Initial UI implementation took longer than expected. Need to prioritize UI tasks earlier in the sprint.
+  - Progress was impacted due to database server's restriction on computing hours. Need to do proper researching before choosing a platform.
+
+**Notes**
+
+- Tasks were assigned to ensure members are having enough flexibility.
+- Regular team meetings, client meetings and stand-ups to keep the team aligned with project goals.
+- Review sessions to gather feedback and adjust any updates/improvements.
+- Need to be ready with backup plans for unexpected issues.
+- Prioritise and allocate additional time for UI refinement and feedback integration.
+
+
+Keep Doing | Stop Doing | Start Doing
+-- | -- | --
+Continue regular client and team meetings. | Avoiding UI tasks until later in the sprint. | Prioritize UI tasks earlier in the sprint.
+Helping each other out whenever needed | Delaying sprint starts | Prepare backup plans for deployment challenges.
+Regularly updating Figma designs and UI. | Delaying feature finalization to the last week. | Finalize features progressively throughout sprint.
+Mid-sprint check-ins to evaluate progress and well-being | committing to too much work without taking care of well-being | Plan a time management strategy
