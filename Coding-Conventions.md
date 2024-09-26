@@ -1,5 +1,23 @@
 To maintain standard of code quality and consistency throughout the project, we have decided to adhere to the following coding conventions and processes:
 
+# General Coding Style
+
+- Naming Conventions:
+
+  - Use camelCase for variables, functions, and object properties.
+    - `let userName = "JohnDoe";`
+    - `function calculateTotalAmount() { ... }`
+
+  - Use PascalCase for class and constructor names.
+    - `class UserAccount { ... }`
+
+  - Constants should be named using UPPER_SNAKE_CASE.
+    - `const MAX_RETRY_COUNT = 5;`
+
+  - File names should be in kebab-case for JavaScript and React components.
+    - `login-form.js`
+    - `user-profile.jsx`
+
 # Git Commit and Branching Conventions
 
 - Commit Message Guidelines:
@@ -25,3 +43,12 @@ To maintain standard of code quality and consistency throughout the project, we 
     - Resolve any conflicts collectively to ensure everyone understands the changes and is satisfied with the final merge.
   - Main Branch (main):
     - After some features are merged into `dev` and tested, the `dev` branch will be merged into the `main` branch for deployment.
+
+# Code Review Process
+
+- Peer Review:
+  - All features must go through a peer review before merging into the dev branch.
+  - At least one other team member must review the code and provide feedback.
+
+- Approval:
+  - After addressing review comments, the reviewer will approve the merge.
