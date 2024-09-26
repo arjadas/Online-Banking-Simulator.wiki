@@ -29,9 +29,9 @@
 
 - Tharathep showcased his progress on the card section, featuring a card with a number, CVC, and expiry date that can be censored with a button click. However, the client preferred a card-flipping feature. Tharathep agreed to modify the design as requested and will update the Figma components accordingly.
 
-- Razeen reported on his development of the login and signup pages. He mentioned that these pages were not dimension-responsive and agreed to making them adaptable to different screen sizes.
+- Razeen reported on his development of the login and signup pages. He mentioned that these pages were not dimension-responsive and agreed to making them adaptable to different screen sizes. Needs more work on the colour and details about the boxes and buttons used.
 
-- Fahim demonstrated his work on the transaction and history pages, which include a “Download PDF” button. He noted that someone from the backend team needs to implement the actual download functionality. Overall, the pages are responsive and visually appealing.
+- Fahim demonstrated his work on the transaction and history pages. He included the functionality of sorting the transaction history according to some criteria. He will be working to include a “Download PDF” button and noted that someone from the backend team needs to implement the actual download functionality. Overall, the pages are responsive and visually appealing. More work in fixing minute details on the UI is needed.
 
 - Except for the login and signup pages, all other pages currently have a white background. The team discussed selecting a suitable background design for the entire app.
 
