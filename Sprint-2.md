@@ -51,14 +51,14 @@ Week | Task Description | Size Estimation | Assigned To | Status
   | Set up frontend components | Large | Fahim, Razeen | Completed
   | Authentication & Database decisions | Medium | Arja, Aden | Completed
   | Create basic pages: Home, Login, Signup | Large | Tharathep, Arja | Completed
-  | Update Figma designs | Medium | Fahim, Tharathep | In Progress
+  | Update Figma designs | Medium | Fahim, Tharathep | Ongoing
 8 | Deploy the web app | Medium | Arja, Aden | Completed
   | Implement money transfer functionality | Medium | Aden | Completed
   | Implement UI for pages | Large | Razeen, Tharathep, Fahim | Completed
   | Complete remaining features | Large | Entire Team | Ongoing
   | Brainstorm and implement client suggestions | Medium | Entire Team | Completed
-9 | Finalize all preliminary features | Large | Entire Team | Completed
-  | Code review & merge branches | Large | Arja, Aden | Ongoing
+9 | Finalize all preliminary features | Large | Entire Team | Ongoing
+  | Code review & merge branches | Large | Arja, Aden | Completed
   | Final deployment and testing | Medium | Arja, Aden | Ongoing
 
 
