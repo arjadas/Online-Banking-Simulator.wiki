@@ -10,6 +10,8 @@
 
 - Meeting Date: 10-08-2024
 
+- Meeting Duration: 45 minutes
+
 - Attendees:
   - Aden Diamond
   - Arja Das
