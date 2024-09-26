@@ -5,7 +5,7 @@
 - Goals:
   - Implement several pages of the app with basic functionalities.
   - Deploy the web app on a server.
-  - Finalize features and UI as per client requirements.
+  - Finalise features and UI as per client requirements.
 
 # Planning
 
@@ -38,7 +38,7 @@
   - Brainstorm ideas for improving UI and implement client suggestions.
 
 - Week 9
-  - Finalize all features based on client and team feedback.
+  - Finalise all features based on client and team feedback.
   - Conduct a comprehensive code review.
   - Merge all branches into the dev branch, followed by merging into main for final deployment.
   - Final deployment of the app on the server and conduct some testing before the second progress review report deadline.
@@ -57,7 +57,7 @@ Week | Task Description | Size Estimation | Assigned To | Status
   | Implement UI for pages | Large | Razeen, Tharathep, Fahim | Completed
   | Complete remaining features | Large | Entire Team | Ongoing
   | Brainstorm and implement client suggestions | Medium | Entire Team | Completed
-9 | Finalize all preliminary features | Large | Entire Team | Ongoing
+9 | Finalise all preliminary features | Large | Entire Team | Ongoing
   | Code review & merge branches | Large | Arja, Aden | Completed
   | Final deployment and testing | Medium | Arja, Aden | Ongoing
 
@@ -90,7 +90,7 @@ Week | Task Description | Size Estimation | Assigned To | Status
 
 - What could be improved:
   - Faced delays in deployment due to unexpected server issues. Need to allocate more buffer time for deployment in future sprints.
-  - Initial UI implementation took longer than expected. Need to prioritize UI tasks earlier in the sprint.
+  - Initial UI implementation took longer than expected. Need to prioritise UI tasks earlier in the sprint.
   - Progress was impacted due to database server's restriction on computing hours. Need to do proper researching before choosing a platform.
 
 **Notes**
@@ -107,7 +107,7 @@ Week | Task Description | Size Estimation | Assigned To | Status
 
 Keep Doing | Stop Doing | Start Doing
 -- | -- | --
-Continue regular client and team meetings. | Avoiding UI tasks until later in the sprint. | Prioritize UI tasks earlier in the sprint.
+Continue regular client and team meetings. | Avoiding UI tasks until later in the sprint. | Prioritise UI tasks earlier in the sprint.
 Helping each other out whenever needed | Delaying sprint starts | Prepare backup plans for deployment challenges.
-Regularly updating Figma designs and UI. | Delaying feature finalization to the last week. | Finalize features progressively throughout sprint.
+Regularly updating Figma designs and UI. | Delaying feature finalization to the last week. | Finalise features progressively throughout sprint.
 Mid-sprint check-ins to evaluate progress and well-being | committing to too much work without taking care of well-being | Plan a time management strategy
