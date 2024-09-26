@@ -11,6 +11,7 @@ We have weekly standup meetings, with sprints for several development stages.
 
 # Sprints
   - [Sprint 1](https://github.com/arjadas/Online-Banking-Simulator/wiki/Sprint-1)
+  - [Sprint 2](https://github.com/arjadas/Online-Banking-Simulator/wiki/Sprint-2)
 
 # Methods
   - [Kanban](https://github.com/arjadas/Online-Banking-Simulator/wiki/Method-%E2%80%90-Kanban-Board)
