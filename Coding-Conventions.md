@@ -8,15 +8,19 @@ To maintain standard of code quality and consistency throughout the project, we 
     - `let userName = "JohnDoe";`
     - `function calculateTotalAmount() { ... }`
 
-  - Use PascalCase for class and constructor names.
-    - `class UserAccount { ... }`
+  - File names should be in camelCase for routes.
+    - `paySomeone.tsx`
 
-  - Constants should be named using UPPER_SNAKE_CASE.
-    - `const MAX_RETRY_COUNT = 5;`
+  - File names should be in PascalCase for components.
+    - `AcountCard.tsx`
 
-  - File names should be in kebab-case for JavaScript and React components.
-    - `login-form.js`
-    - `user-profile.jsx`
+- Comments and Documentation:
+  - Use `//` for single-line comments and `/* ... */` for multi-line comments.
+
+- Code Formatting:
+  - Use 2 spaces for indentation.
+  - Always include a space after keywords like `if`, `for`, `while`.
+  - Use single quotes for strings, unless a string contains a single quote that would need escaping.
 
 # Git Commit and Branching Conventions
 
@@ -49,6 +53,9 @@ To maintain standard of code quality and consistency throughout the project, we 
 - Peer Review:
   - All features must go through a peer review before merging into the dev branch.
   - At least one other team member must review the code and provide feedback.
+
+- Code Quality Check:
+  - Ensure adherence to coding conventions, proper documentation, and code readability.
 
 - Approval:
   - After addressing review comments, the reviewer will approve the merge.
