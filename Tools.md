@@ -1,7 +1,7 @@
 ** check regularly for updates
 
 - Frontend: HTML, CSS, TypeScript, React, Geist, Redux
-- Backend: NodeJS, SQLite (Local), MySQL (Remote), Firebase Auth, ExpressJS, RedwoodJS, GraphQL, Prisma, Docker
+- Backend: NodeJS, SQLite (Local), PostgreSQL (Remote), Firebase Auth, Remix, Prisma
 - UI/UX Design: Figma
 - Diagrams: Draw.io
 - Personas: Xtensio
