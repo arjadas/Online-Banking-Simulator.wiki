@@ -14,7 +14,7 @@
 
 <img src="https://github.com/user-attachments/assets/50ac456a-4e51-4209-b030-f513adbcbe04" alt="Fahim's picture" width="300"/>
 
-- Front-end Developer, Product Owner
+- Product Owner, Front-end Developer
 
 **Razeen Asief**
 
