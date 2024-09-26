@@ -25,7 +25,7 @@
 
 - Aden updated the deployment site, which caused issues in everyone's coding environment. He provided guidance on how to resolve these issues and get their environments back on track.
 
-- Arja shared his work on the settings page, including a functionality to adjust font size. He faced challenges in applying the font size changes across all pages due to the lack of database storage for the setting. Aden agreed to include this functionality in the database to enable consistency across the application.
+- Arja shared his work on the settings page, including a functionality to adjust font size. He faced challenges in applying the font size changes across all pages due to the lack of database storage for the setting. Aden agreed to look into this to update the database with the environment.
 
 - Tharathep showcased his progress on the card section, featuring a card with a number, CVC, and expiry date that can be censored with a button click. However, the client preferred a card-flipping feature. Tharathep agreed to modify the design as requested and will update the Figma components accordingly.
 
@@ -37,7 +37,7 @@
 
 **Next Steps:**
 
-- **Aden**: Add font size settings to the database to ensure consistent application across all pages.
+- **Aden**: Work on query invalidation, which will also address Arja's issue.
 - **Arja**: Continue working on the settings page, focusing on applying font size changes across the app once database integration is complete.
 - **Tharathep**: Implement the card flip feature as requested by the client and update the Figma components to reflect UI changes.
 - **Razeen**: Make the login and signup pages responsive to different screen sizes.
