@@ -2,4 +2,4 @@ All decision makings mostly occur during team meetings which are discussed in de
 
 The development direction is decided during these meetings, based on [communication with the client](https://github.com/arjadas/Online-Banking-Simulator/wiki/Communication-with-Client).
 
-The coding conventions we have decided to follow for this project can be found [here](https://github.com/arjadas/Online-Banking-Simulator/wiki/Coding-Conventions)
+The coding conventions we have decided to follow for this project can be found [here](https://github.com/arjadas/Online-Banking-Simulator/wiki/Coding-Conventions).
