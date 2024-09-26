@@ -60,6 +60,8 @@ Week 6 | Design Web Interface / UI in Figma | Large | Tharathep, Fahim, Razeen |
 
 - Meeting Date: 01-09-2024
 
+- Meeting Duration: 30 minutes
+
 - Attendees:
   - Aden Diamond
   - Arja Das
