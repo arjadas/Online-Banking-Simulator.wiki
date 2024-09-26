@@ -64,7 +64,7 @@ Week | Task Description | Size Estimation | Assigned To | Status
 
 # Review and Retrospects
 
-- Meeting Date: 24-09-2024
+- Meeting Date: 25-09-2024
 
 - Meeting Duration: 35 minutes
 
