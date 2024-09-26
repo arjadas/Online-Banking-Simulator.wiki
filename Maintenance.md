@@ -6,7 +6,7 @@ Unlike RedwoodJS, which distinctly separates frontend and backend concerns, Remi
 
 # Changed database from Neon to Xata
 
-We switched from Neon to Xata because Neon imposes a monthly usage traffic limit on the free plan, which we exceeded during the development phase. Specifically, Neon offers only 5 GB of computing in its free tier and limits to a certain number of connections and data traffic per month. On the other hand, Xata provides a more flexible free tier with a higher data storage limit of 15 GB and a higher data traffic rate, making it a better choice for our needs.
+We switched the server from Neon to Xata because Neon imposes a monthly usage traffic limit on the free plan, which we exceeded during the development phase. Specifically, Neon offers only 5 GB of computing in its free tier and limits to a certain number of connections and data traffic per month. On the other hand, Xata provides a more flexible free tier with a higher data storage limit of 15 GB and a higher data traffic rate, making it a better choice for our needs.
 
 # Updated UI by changing the background colour
 
