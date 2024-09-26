@@ -23,7 +23,7 @@
 
 - Each team member presented their progress and sought feedback and suggestions from the group to improve their work.
 
-- Aden updated the deployment site, which caused issues in everyone's coding environment. He provided guidance on how to resolve these issues and get their environments back on track.
+- Aden updated the deployment site, which caused issues in everyone's coding environment. He provided guidance on how to resolve these issues and get their environments back on track. He suggested reconfiguring the .env file content to fix the issue.
 
 - Arja shared his work on the settings page, including a functionality to adjust font size. He faced challenges in applying the font size changes across all pages due to the lack of database storage for the setting. Aden agreed to look into this to update the database with the environment.
 
