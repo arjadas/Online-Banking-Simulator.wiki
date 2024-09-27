@@ -84,6 +84,7 @@
   - [25-09-2024](https://github.com/arjadas/Online-Banking-Simulator/wiki/Team-Meeting-25%E2%80%9009%E2%80%902024)
 
 - [Mini meetings](https://github.com/arjadas/Online-Banking-Simulator/wiki/Meeting-Log#mini-meetings)
+  - [20-08-2024](https://github.com/arjadas/Online-Banking-Simulator/wiki/Mini-Meeting-20%E2%80%9008%E2%80%902024)
   - [29-08-2024](https://github.com/arjadas/Online-Banking-Simulator/wiki/Mini-Meeting-29%E2%80%9008%E2%80%902024)
   - [15-09-2024](https://github.com/arjadas/Online-Banking-Simulator/wiki/Mini-Meeting-15%E2%80%9009%E2%80%902024)
   - [21-09-2024](https://github.com/arjadas/Online-Banking-Simulator/wiki/Mini-Meeting-21%E2%80%9009%E2%80%902024)
