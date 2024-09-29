@@ -26,4 +26,6 @@
 
 - Despite the setbacks, we decided to commit whatever features were ready to the main branch to avoid further delays and maintain momentum.
 
-- Aden expressed dissatisfaction with the current design of the login page, noting that it needs more improvement. He may also take over the cards section implementation later if needed.
+- Aden expressed dissatisfaction with the current design of the login page, noting that it needs more improvement. He may also take over the UI implementation later if needed.
+
+- Aden will try to fix as many issues he can to make the website deploy before our next sprint.
