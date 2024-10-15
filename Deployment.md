@@ -6,4 +6,5 @@ We have deployed our Remix app on Cloudflare Pages (+ Workers). It is Software-a
 Our Prisma ORM is connected through an adapter to Cloudflare D1, a DaaS that is hosted on the Edge and wraps SQLite.
 
 [Click here to view our website](https://learn-to-bank.pages.dev/)
+
 [Click here to view our admin console](https://learn-to-bank-admin-console.pages.dev/)
