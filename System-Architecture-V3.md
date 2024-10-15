@@ -8,6 +8,6 @@ Since we switched to using Cloudflare D1, we can no longer use NocoDB for an adm
 
 See below for a system architecture diagram.
 
-![Architecural Design drawio (4)](https://github.com/user-attachments/assets/bf774a95-d1cb-4c78-957e-4a73cc277cc7)
+![Architecural Design drawio (5)](https://github.com/user-attachments/assets/082c3a9e-4aa8-4e9d-8c8d-f80d5a264abb)
 
 
