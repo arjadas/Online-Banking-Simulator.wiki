@@ -10,6 +10,15 @@ Here are some examples of the types of branches we can have in our project. If u
   - `feature/user-authentication`
   - `feature/transaction-history`
 
+# Improvement Branches:
+
+- Used for improving existing features
+
+- Naming convention: improvement/[improvement-name]
+
+- Examples:
+  - `improvement/pay-someone-interface`
+  - `improvement/accounts-interface`
 
 # Bugfix Branches:
 
