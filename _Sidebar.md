@@ -72,6 +72,7 @@
   - [16-08-2024](https://github.com/arjadas/Online-Banking-Simulator/wiki/Client-Meeting-16%E2%80%9008%E2%80%902024)
   - [30-08-2024](https://github.com/arjadas/Online-Banking-Simulator/wiki/Client-Meeting-30%E2%80%9008%E2%80%902024)
   - [20-09-2024](https://github.com/arjadas/Online-Banking-Simulator/wiki/Client-Meeting-20%E2%80%9009%E2%80%902024)
+  - [11-10-2024](https://github.com/arjadas/Online-Banking-Simulator/wiki/Client-Meeting-11%E2%80%9010%E2%80%902024)
 
 - [Team Meetings](https://github.com/arjadas/Online-Banking-Simulator/wiki/Meeting-Log#team-meetings)
   - [07-08-2024](https://github.com/arjadas/Online-Banking-Simulator/wiki/Team-Meeting-07%E2%80%9008%E2%80%902024)
