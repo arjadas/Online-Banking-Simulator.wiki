@@ -53,6 +53,7 @@
   - [06-09-2024](https://github.com/arjadas/Online-Banking-Simulator/wiki/Stand%E2%80%90up-Meeting-06%E2%80%9009%E2%80%902024)
   - [13-09-2024](https://github.com/arjadas/Online-Banking-Simulator/wiki/Stand%E2%80%90up-Meeting-13%E2%80%9009%E2%80%902024)
   - [20-09-2024](https://github.com/arjadas/Online-Banking-Simulator/wiki/Stand%E2%80%90up-Meeting-20%E2%80%9009%E2%80%902024)
+  - [04-10-2024](https://github.com/arjadas/Online-Banking-Simulator/wiki/Stand%E2%80%90up-Meeting-04%E2%80%9010%E2%80%902024)
 
 - [Sprints](https://github.com/arjadas/Online-Banking-Simulator/wiki/Agile-Ceremonies#sprints)
   - [Sprint 1](https://github.com/arjadas/Online-Banking-Simulator/wiki/Sprint-1)
