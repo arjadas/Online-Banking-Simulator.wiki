@@ -52,7 +52,7 @@ Week | Task Description | Size Estimation | Assigned To | Status
 
 # Review and Retrospects
 
-- Meeting Date: 
+- Meeting Date: 22-10-2024
 
 - Meeting Duration: 
 
