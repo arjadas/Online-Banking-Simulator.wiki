@@ -9,7 +9,7 @@
 
 # Planning
 
-- Meeting Date: 
+- Meeting Date: 30-09-2024
 
 - Meeting Duration: 
 
