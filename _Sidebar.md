@@ -67,8 +67,8 @@
     - [Meeting 05-09-2024](https://github.com/arjadas/Online-Banking-Simulator/wiki/Sprint-2#planning)
     - [Meeting 25-09-2024](https://github.com/arjadas/Online-Banking-Simulator/wiki/Sprint-2#review-and-retrospects)
   - [Sprint 3](https://github.com/arjadas/Online-Banking-Simulator/wiki/Sprint-3)
-    - [Meeting ](https://github.com/arjadas/Online-Banking-Simulator/wiki/Sprint-3#planning)
-    - [Meeting ](https://github.com/arjadas/Online-Banking-Simulator/wiki/Sprint-3#review-and-retrospects)
+    - [Meeting 30-09-2024](https://github.com/arjadas/Online-Banking-Simulator/wiki/Sprint-3#planning)
+    - [Meeting 22-10-2024](https://github.com/arjadas/Online-Banking-Simulator/wiki/Sprint-3#review-and-retrospects)
 
 - [Methods](https://github.com/arjadas/Online-Banking-Simulator/wiki/Agile-Ceremonies#methods)
   - [Kanban](https://github.com/arjadas/Online-Banking-Simulator/wiki/Method-%E2%80%90-Kanban-Board)
