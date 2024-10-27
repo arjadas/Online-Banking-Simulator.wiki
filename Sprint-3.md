@@ -49,21 +49,21 @@
 Week | Task Description | Size Estimation | Assigned To | Status
 -- | -- | -- | -- | --
 10 | Finish UI for login and signup pages | Medium | Razeen Asief | Completed
- | Transactions page UI improvements | Medium | Fahim Faysal | Completed
- | Fix money transfer decimal issue | Medium | Razeen Asief | Completed
- | "Pay Someone" page (add recent transaction accounts) | Medium | Arja Das | Completed
- | Settings page updates (name, password, theme) | Medium | Tharathep Chaiwanichkul | Completed
- | Start admin console development | Large | Aden Diamond | In Progress
+|  | Transactions page UI improvements | Medium | Fahim Faysal | Completed
+|  | Fix money transfer decimal issue | Medium | Razeen Asief | Completed
+|  | "Pay Someone" page (add recent transaction accounts) | Medium | Arja Das | Completed
+|  | Settings page updates (name, password, theme) | Medium | Tharathep Chaiwanichkul | Completed
+|  | Start admin console development | Large | Aden Diamond | In Progress
 11 | Finish UI for recurring/scheduled payments | Medium | Razeen Asief | Completed
- | Finalise admin console | Large | Aden Diamond | Completed
- | Transfer payment logic (Account and BSB) | Small | Aden Diamond | Completed
- | PDF download feature | Medium | Arja Das | Completed
- | Cards section | Medium | Tharathep Chaiwanichkul | Completed
- | Add footer disclaimer | Small | Razeen Asief | Completed
+|  | Finalise admin console | Large | Aden Diamond | Completed
+|  | Transfer payment logic (Account and BSB) | Small | Aden Diamond | Completed
+|  | PDF download feature | Medium | Arja Das | Completed
+|  | Cards section | Medium | Tharathep Chaiwanichkul | Completed
+|  | Add footer disclaimer | Small | Razeen Asief | Completed
 12 | Notifications pop-up | Medium | Arja Das, Aden Diamond | Completed
-12 | Session expiry and route management | Large | Arja Das | Completed
-12 | Testing all features | Large | All Members | In Progress
-12 | Final deployment | Medium | Aden Diamond | Pending
+|  | Session expiry and route management | Large | Arja Das | Completed
+|  | Testing all features | Large | All Members | In Progress
+|  | Final deployment | Medium | Aden Diamond | Pending
 
 
 # Review and Retrospects
