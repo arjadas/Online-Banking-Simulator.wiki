@@ -22,7 +22,7 @@
 
 - Tharathep implemented key features for the cards section and settings. Although significant progress has been made, these features still require some modifications before they are finalized. Tharathep is aiming to complete these updates soon.
 
-- Aden reported on the progress made in the development of the admin console. Almost all functionalities have been completed.
+- Aden reported on the progress made in the development of the admin console. Almost all functionalities have been completed. He also finished implementing the notifications. Arja had a concern that the user was notified itself that they have made a transaction. Aden said it was intentional.
 
 - Aden will merge the `dev` branch into `main` and deploy it to reflect the latest updates before the upcoming team presentation, ensuring that all changes are available for demonstration.
 
