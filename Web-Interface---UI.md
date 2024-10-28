@@ -26,3 +26,7 @@ During the development of the application, we found that using plain, solid colo
 
 Although the Figma design was originally different, we made these improvements during development to enhance the final product. The original Figma design was retained as our inspiration, guiding the overall design evolution.
 
+Below are a few photos of how our application looks:
+
+<img width="1271" alt="image" src="https://github.com/user-attachments/assets/c9e3c8fe-0147-4ea2-8579-a473ee6e4aab">
+
