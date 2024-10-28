@@ -12,6 +12,6 @@
 |------------|------------|---------------|---------------|
 | Aden |  |  |  |
 | Arja |  |  |  |
-| Fahim |  |  |  |
+| Fahim | Enhanced the aesthetics of the transaction history page | Add confirm password in Sign up page | Personal issues and assignments |
 | Razeen |  |  |  |
 | Tharathep |  |  |  |
