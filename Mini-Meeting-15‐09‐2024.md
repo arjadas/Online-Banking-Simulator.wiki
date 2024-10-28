@@ -1,6 +1,6 @@
 # Attendees
 - Arja Das
-- Razeen Asief
+- Aden Diamond
 
 
 # Meeting Details
