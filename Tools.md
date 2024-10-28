@@ -2,6 +2,9 @@
 
 - Frontend: HTML, CSS, TypeScript, React, Geist, Redux
 - Backend: NodeJS, SQLite (Local), PostgreSQL (Remote), Firebase Auth, Remix, Prisma
+- Build tools - Vite
+- Frontend Testing: StoryBoooks
+- Backend Testing: Vite
 - UI/UX Design: Figma
 - Diagrams: Draw.io
 - Personas: Xtensio
