@@ -83,7 +83,7 @@ Week | Task Description | Size Estimation | Assigned To | Status
 
 - Completed the majority of planned features, including transaction improvements, recurring payments, and admin console functionality.
 - Client was satisfied with the final product that we demonstrated to her in the meeting.
-- Need to finish the rest of the tasks remaining as soon as possible.
+- We have made a start to testing the application but needs more test cases to be done.
 
 **Retrospective**
 
