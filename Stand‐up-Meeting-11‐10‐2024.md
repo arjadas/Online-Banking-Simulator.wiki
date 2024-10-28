@@ -14,4 +14,4 @@
 | Arja |  |  |  |
 | Fahim | Added Confirm Password feature in Sign up page | Add new summary feature in the transaction history page | Assignments and personal issues |
 | Razeen |  |  |  |
-| Tharathep |  |  |  |
+| Tharathep | Fix text scaling, completed settings and forget password page UI | Create new tables for credit and credit cards and connect to accounts | Personal commitments and other assignments |
