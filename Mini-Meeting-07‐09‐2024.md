@@ -7,6 +7,7 @@
 
 **Meeting Duration:**
 - 1 hour
+
 **Agenda:**
 - Fix issues with Transactions page UI.
 
