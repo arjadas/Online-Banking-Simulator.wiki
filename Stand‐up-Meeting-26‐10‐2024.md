@@ -14,4 +14,4 @@
 | Arja |  |  |  |
 | Fahim | Done with the presentation | Finalise the product | Preparation for exams |
 | Razeen |  |  |  |
-| Tharathep | Resolve database migration issues and finalise Debit and Credit card section, merge to dev, and add test cases | Finalise the product and complete test cases | Other assignments and sleep |
+| Tharathep | Resolved database migration issues and finalised Debit and Credit card section and merged to dev | Finalise the product and complete test cases | Other assignments and sleep |
