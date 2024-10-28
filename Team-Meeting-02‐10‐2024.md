@@ -24,6 +24,7 @@
 
 - UI for transactions page:
   - Fahim has started working on the UI and shared his plans for improvements. Like, adding a search bar that will allow users to search items based on inputted keywords, and implementing a dropdown button to filter transactions by the selected bank account.
+  - Aden reminded Fahim to make the account names in transaction in badges and give them specific colours.
 
 - Branching and Git Workflow:
   - Arja highlighted the importance of frequent commits rather than one large push: can rollback to previous commit in case something doesn't go as planned easily rather than trying hard to remember what changes were made.
