@@ -29,7 +29,9 @@
   - The admin console requires additional help, specifically with creating and editing functions, which are currently not working.
 
 - Feature Implementations and Fixes:
-  - The team discussed about the download feature for statements, fixing transaction display issues (decimal handling), and adjusting the UI to ensure proper scaling with text size.
+  - Fahim showed everyone his current progress with the transactions page. His implementation of the search bar, and modification of the placement positions of different components to make it look nicer.
+  - Arja started working on fixing an issue where same user account was appearing several times in pay someone page. It needs to be unique. He will also start working on implementing the pdf download feature.
+  - We discussed about the download feature for statements, fixing transaction display issues (decimal handling), and adjusting the UI to ensure proper scaling with text size.
   - The transactions should be displayed with the most recent transactions being displayed first.
   - There were requests to improve the experience for transferring money between accounts. Some bugs were reported with the website, such as application errors when switching pages. Arja will try to fix it while doing the route management.
 
