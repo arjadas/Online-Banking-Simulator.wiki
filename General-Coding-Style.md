@@ -18,7 +18,7 @@
   - Always include a space after keywords like `if`, `for`, `while`.
   - Use single quotes for strings, unless a string contains a single quote that would need escaping.
   - For defining a component (except providers), use a const and an arrow:
-  - Use `const `instead of `let `or `var `where possible.
+  - Use `const `instead of `let` or `var` where possible.
 
 `const Component: React.FC<ComponentProps> = ({ accounts, userPrevContact, onBack, actionData }) => {`
 
