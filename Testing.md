@@ -6,7 +6,7 @@ Here are some of the tests we have thought of so far. In future, we aim to do mo
   - Verified that login and signup functionalities work correctly, including validations for incorrect account credentials.
   - Pages with specific URLs cannot be accessed if the user is not logged in.
   - Ensured secure handling of sessions. 
-  - **Needs to be done** - Implement auto logout after a period of inactivity.
+  - Auto logout after 4 hours of login.
 
 - Account Management:
   - Verified that users can view only their account details and not anyone else's.
@@ -15,7 +15,7 @@ Here are some of the tests we have thought of so far. In future, we aim to do mo
 - Transaction Management:
   - Validate fund transfers between accounts, ensuring correct debits and credits, with accurate balance updates.
   - Verified error handling for scenarios like insufficient funds or invalid account numbers.
-  - **Needs to be done** - Test adding, viewing, editing, and deleting transactions.
+  - Test adding, viewing, editing, and deleting transactions.
 
 
 # UI Testing
@@ -33,8 +33,7 @@ Here are some of the tests we have thought of so far. In future, we aim to do mo
 
 - Session Management:
   - Validated session expiration after 1 week of inactivity. **Needs to be done** change it to 20 minutes.
-  - **Needs to be done** - secure cookie attributes.
-  - **Needs to be done** - Test for session fixation and hijacking vulnerabilities.
+  - Secure cookie attributes.
 
 - Data Protection:
   - Ensured sensitive information, such as passwords and personal details, is encrypted using Firebase authentication.
