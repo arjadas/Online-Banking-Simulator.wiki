@@ -28,5 +28,5 @@ Although the Figma design was originally different, we made these improvements d
 
 Below are a few photos of how our application looks:
 
-<img width="1271" alt="image" src="https://github.com/user-attachments/assets/c9e3c8fe-0147-4ea2-8579-a473ee6e4aab">
+![Home Page](https://github.com/user-attachments/assets/c9e3c8fe-0147-4ea2-8579-a473ee6e4aab)
 
