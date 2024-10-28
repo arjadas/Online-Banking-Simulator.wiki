@@ -6,7 +6,7 @@
 # Meeting Details
 
 **Meeting Duration:**
-- 25 minutes
+- 15 minutes
 
 **Agenda:**
 - Resolving Issues with Razeen's VSCode Environment
