@@ -9,7 +9,7 @@
 # Meeting Details
 
 **Meeting Duration:**
-- 1 hour 40 minutes
+- 1 hour 15 minutes
 
 **Key Discussions:**
 
