@@ -54,3 +54,8 @@ For UI component testing, Storybook will provide a dedicated environment to deve
 In addition to Jest and Storybook, time-permitting we may explore using Cypress for end-to-end testing. This will help us simulate user interactions in the browser and verify the overall application flow, ensuring all parts of the app work together seamlessly.
 
 Moving forward, we'll commence automating these tests in our CI/CD pipeline, by setting up appropriate GitHub Actions, to catch issues early in each feature's development cycle.
+
+______
+
+Update 28/10/2024:
+We have found that Vitest, not Jest, is the best approach for all-round testing for our framework, Remix + Cloudflare pages. We successfully implemented it for unit testing and found that our appropriately written tests have passed. We have also done rigorous UI testing to make sure all components render properly, are continuing to implement Storybook for more thorough UI testing. If this is not successful we will look into UI testing with Vitest or Cypress.
