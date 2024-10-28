@@ -12,6 +12,6 @@
 |------------|------------|---------------|---------------|
 | Aden |  |  |  |
 | Arja |  |  |  |
-| Fahim |  |  |  |
+| Fahim | Done with the presentation | Finalise the product | Preparation for exams |
 | Razeen |  |  |  |
 | Tharathep |  |  |  |
