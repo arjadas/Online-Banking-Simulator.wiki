@@ -20,6 +20,7 @@
 
 - Database Issues:
   - The database integration had issues, specifically regarding old configurations involving Postgres. Aden mentioned moving to Cloudflare D1, which is expected to simplify database operations.
+  - Arja will help anyone who is facing issues to migrate to the new database platform after the meeting.
   - Credentials, such as wrangler.toml and .env were found in the repository that should be excluded via ".gitignore". These files were mentioned in the .gitignore, but still got uploaded to the repository. Arja will try to fix it.
 
 - Task Delegation and Progress Updates:
