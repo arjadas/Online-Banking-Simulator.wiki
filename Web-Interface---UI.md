@@ -26,7 +26,11 @@ During the development of the application, we found that using plain, solid colo
 
 Although the Figma design was originally different, we made these improvements during development to enhance the final product. The original Figma design was retained as our inspiration, guiding the overall design evolution.
 
-Below are a few photos of how our application looks:
+Admin Console:
+![Screenshot 2024-10-28 233400](https://github.com/user-attachments/assets/2feb95a1-5732-4262-8ab0-b91c77cc22cd)
+![Screenshot 2024-10-28 233338](https://github.com/user-attachments/assets/207ef6e6-6dbd-405b-875a-9530573f6034)
+
+Below are screenshots of our final product:
 
 Home:
 ![Home Page](https://github.com/user-attachments/assets/f48836d2-3fb5-4ecd-8f7b-1ef914c6cd16)
@@ -39,8 +43,6 @@ Cards:
 
 Settings:
 ![Settings](https://github.com/user-attachments/assets/3365a934-36f0-4597-aa19-a919780f7111)
-
-
 
 
 
