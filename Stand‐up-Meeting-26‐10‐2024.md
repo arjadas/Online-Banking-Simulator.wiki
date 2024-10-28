@@ -10,7 +10,7 @@
 
 | Name | What have you completed since the last stand-up| What do you plan to do until the next stand-up | Is there anything blocking you? |
 |------------|------------|---------------|---------------|
-| Aden |  |  |  |
+| Aden | Continued to work on implementing testing frameworks | Polishing off the app, add business logic for recurring payments. | Other demands from university and personal life. |
 | Arja |  |  |  |
 | Fahim | Done with the presentation | Finalise the product | Preparation for exams |
 | Razeen |  |  |  |
