@@ -40,4 +40,4 @@
 - Fahim: Fix transactions page.
 - Razeen: Finish UI for login as soon as possible.
 - Arja: Oversee the merge process during group meetings, ensuring all members follow branching conventions.
-- Arja had to give back the laptop he borrowed from university, and he was still managing to get another laptop from university. Until that time, he can't start coding.
+- Arja had to give back the laptop he borrowed from university, and he was still managing to get another laptop from university. Until that time, he can't start coding, hence, no progress in his task.
