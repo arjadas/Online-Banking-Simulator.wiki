@@ -15,3 +15,14 @@ Design Goal:
 - Make use of icons to assist in navigation.
 - Non-white and not distracting light background color to soothe the eyes.
 - Use design patterns and simple buttons clustering for ease of use.
+
+**Note:**
+
+During the development of the application, we found that using plain, solid colors provided a more appealing and consistent user experience. Consequently, we opted for a simplified color palette with a limited range of colors.
+- For example, some of the cards in the original Figma design featured yellow shades, but we chose to keep them all white for a cleaner look.
+- The transaction history initially highlighted account names with lighter shades, but we decided to use solid colors for better clarity.
+- We also refined the icons, ensuring they better aligned with the type of transaction being represented.
+- Additionally, the titles and navigation bar were restructured into a card format, which gave the interface a more cohesive appearance.
+
+Although the Figma design was originally different, we made these improvements during development to enhance the final product. The original Figma design was retained as our inspiration, guiding the overall design evolution.
+
