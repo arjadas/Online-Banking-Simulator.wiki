@@ -9,7 +9,7 @@
 - 40 minutes
 
 **Agenda:**
-UI Theme Discussion - Deciding on a  suitable background
+UI Theme Discussion - Deciding on a suitable background
 
 **Key Points Discussed:**
 
