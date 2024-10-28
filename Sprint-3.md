@@ -27,7 +27,7 @@
   - Work on improving the transactions page UI and make necessary enhancements.
   - Fix the issue with decimal places in money transfers.
   - Start working on the "Pay Someone" page to include recently made transaction accounts.
-  - Start working on settings page to include options for changing name, password and theme.
+  - Start working on the cards section, creating cards for each account except savings account.
   - Start working on the admin console.
 
 - Week 11
@@ -35,7 +35,7 @@
   - Finalise admin console.
   - Implement the transfer payment logic to support payments via account and BSB number.
   - Implement the PDF download feature for transactions.
-  - Start working on the cards section, creating cards for each account except savings account.
+  - Start working on settings page to include options for changing name, password and theme.
   - Add the footer indicating that "Learn to Bank" is a simulator.
 
 - Week 12
@@ -52,13 +52,13 @@ Week | Task Description | Size Estimation | Assigned To | Status
 |  | Transactions page UI improvements | Medium | Fahim Faysal | Completed
 |  | Fix money transfer decimal issue | Medium | Razeen Asief | Completed
 |  | "Pay Someone" page (add recent transaction accounts) | Medium | Arja Das | Completed
-|  | Settings page updates (name, password, theme) | Medium | Tharathep Chaiwanichkul | Completed
+|  | Cards section | Medium | Tharathep Chaiwanichkul | Completed
 |  | Start admin console development | Large | Aden Diamond | In Progress
 11 | Finish UI for recurring/scheduled payments | Medium | Razeen Asief | Completed
 |  | Finalise admin console | Large | Aden Diamond | Completed
 |  | Transfer payment logic (Account and BSB) | Small | Aden Diamond | Completed
 |  | PDF download feature | Medium | Arja Das | Completed
-|  | Cards section | Medium | Tharathep Chaiwanichkul | Completed
+|  | Settings page updates (name, password, theme) | Medium | Tharathep Chaiwanichkul | Completed
 |  | Add footer disclaimer | Small | Razeen Asief | Completed
 12 | Notifications pop-up | Medium | Arja Das, Aden Diamond | Completed
 |  | Session expiry and route management | Large | Arja Das | Completed
