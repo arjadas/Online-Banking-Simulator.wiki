@@ -30,6 +30,8 @@
 
 - Testing of the product has not yet begun, largely due to delays caused by a recent change in the database platform. We agreed that testing needs to be prioritised, and everyone was requested to start looking into it to the best of their capacity.
 
+- Fahim mentioned that the components he has made has nothing to do with testing.
+
 
 **Notes:**
 
