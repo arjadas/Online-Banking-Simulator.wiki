@@ -14,4 +14,4 @@
 | Arja |  |  |  |
 | Fahim | Added badges, new summary feature and finalised the transaction history page | Prepare for the presentation | Personal issues and sleep |
 | Razeen |  |  |  |
-| Tharathep |  |  |  |
+| Tharathep | Help prepare presentation slides, update settings UI and connect settings to each user to save changes | Resolve database migration issues and finalise Debit and Credit card section, and add test cases | Personal commitments and other assignments |
