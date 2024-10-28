@@ -12,6 +12,6 @@
 |------------|------------|---------------|---------------|
 | Aden |  |  |  |
 | Arja |  |  |  |
-| Fahim |  |  |  |
+| Fahim | Added Confirm Password feature in Sign up page | Add new summary feature in the transaction history page | Assignments and personal issues |
 | Razeen |  |  |  |
 | Tharathep |  |  |  |
