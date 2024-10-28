@@ -14,4 +14,4 @@
 | Arja |  |  |  |
 | Fahim | Enhanced the aesthetics of the transaction history page | Add confirm password in Sign up page | Personal issues and assignments |
 | Razeen |  |  |  |
-| Tharathep |  |  |  |
+| Tharathep | Credit and debit card section | Fix text resizing and add editing personal details in settings | Other assignments and personal commitments |
