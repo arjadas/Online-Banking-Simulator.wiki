@@ -12,6 +12,6 @@
 |------------|------------|---------------|---------------|
 | Aden |  |  |  |
 | Arja |  |  |  |
-| Fahim |  |  |  |
+| Fahim | Added badges, new summary feature and finalised the transaction history page | Prepare for the presentation | Personal issues and sleep |
 | Razeen |  |  |  |
 | Tharathep |  |  |  |
