@@ -41,6 +41,9 @@ Transaction Page:
 Recurring Transaction:
 ![Recurring Transaction](https://github.com/user-attachments/assets/70b8b2b1-bb1d-4642-b522-5904275c4011)
 
+Upcoming transactions:
+![Upcoming transactions](https://github.com/user-attachments/assets/725b7c60-f4f9-485f-81f5-8cb7978541d2)
+
 Cards:
 ![Cards](https://github.com/user-attachments/assets/73dca2d1-60c3-47eb-86e9-257d5300746c)
 
