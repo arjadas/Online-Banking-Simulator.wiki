@@ -38,6 +38,9 @@ Home:
 Transaction Page:
 ![Transactions History](https://github.com/user-attachments/assets/7ac8f61d-79cc-454a-b94c-3f723959df4c)
 
+Recurring Transaction:
+![Recurring Transaction](https://github.com/user-attachments/assets/70b8b2b1-bb1d-4642-b522-5904275c4011)
+
 Cards:
 ![Cards](https://github.com/user-attachments/assets/73dca2d1-60c3-47eb-86e9-257d5300746c)
 
