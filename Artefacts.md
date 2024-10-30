@@ -7,6 +7,7 @@
   - [System Architecture - V1](https://github.com/arjadas/Online-Banking-Simulator/wiki/System-Architecture-V1)
   - [System Architecture - V2](https://github.com/arjadas/Online-Banking-Simulator/wiki/System-Architecture-V2)
   - [System Architecture - V3](https://github.com/arjadas/Online-Banking-Simulator/wiki/System-Architecture-V3)
+  - [System Architecture - V3](https://github.com/arjadas/Online-Banking-Simulator/wiki/System-Architecture-V4)
   - [Database Models](https://github.com/arjadas/Online-Banking-Simulator/wiki/Database-Models)
   - [Process Diagram](https://github.com/arjadas/Online-Banking-Simulator/wiki/Process-Diagram)
   - [Web Interface / UI](https://github.com/arjadas/Online-Banking-Simulator/wiki/Web-Interface---UI)
