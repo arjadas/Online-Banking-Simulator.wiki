@@ -26,7 +26,7 @@ During the development of the application, we found that using plain, solid colo
 
 Although the Figma design was originally different, we made these improvements during development to enhance the final product. The original Figma design was retained as our inspiration, guiding the overall design evolution.
 
-Please follow this link [here](https://github.com/arjadas/Online-Banking-Simulator/wiki/Walk%E2%80%90through) to see our updated application as well as a walk-through of our application.
+**Please follow this link [here](https://github.com/arjadas/Online-Banking-Simulator/wiki/Walk%E2%80%90through) to see our updated application as well as a walk-through of our application.**
 
 **Here are the design choices we have considered while developing the application:**
 
