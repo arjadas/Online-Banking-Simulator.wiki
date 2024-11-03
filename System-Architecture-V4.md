@@ -12,5 +12,5 @@ See below for a system architecture diagram.
 
 ![Architecural Design drawio (6)](https://github.com/user-attachments/assets/ce87150c-c6d9-488f-98fc-c129fe9a0048)
 
-
+Cypress is also now used for testing.
 
