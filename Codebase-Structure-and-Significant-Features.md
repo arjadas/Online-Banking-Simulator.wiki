@@ -15,9 +15,9 @@ Diagram made with Mermaid
 # Features we are proud of
 - The use of a proper relational database
 - Infinite scrolling to view upcoming payments
-- A worker that settled these payments
-- Admin console to perform CRUD operations from our database with RBAC through the use of middleware
-- Robust authentication system
-- Clean user interface using Geist, with thoughtful design choices.
+- A worker that settles these payments
+- An admin console to perform CRUD operations from our database with RBAC through the use of middleware
+- A robust authentication system
+- A clean user interface using Geist, with thoughtful design choices.
 
 
