@@ -3,7 +3,7 @@
 We took pride in making sure our codebase is well structured, using 4 different modules for different purposes. The structure of our codebase demonstrates effective software engineering principles with its clear separation of concerns and modular design. The system is divided into distinct services - the main 'learn-to-bank' core application, a utility service ('learn-to-bank-util'), an admin console ('learn-to-bank-admin-console'), and a cron job service ('learn-to-bank-cron')- each with well-defined boundaries and responsibilities. This structure enables high cohesion, as each component handles a specific set of related functionalities while maintaining low coupling through clear interfaces and minimal dependencies between services. The dependency graph shows thoughtful organization, with the utility service providing shared functionality without creating circular dependencies. The admin console is properly isolated, handling administrative functions separately from the core business logic. The structure makes the system more maintainable and testable. It also should be noted that learn-to-bank-cron's isolation ensures that scheduled tasks don't interfere with the main application flow.
 
 ![Untitled Diagram drawio](https://github.com/user-attachments/assets/73e2fcf0-6317-41eb-8870-d677f7d09cc5)
-Diagram made with Madge
+Diagram made with Madge (might have to view image in new tab)
 
 # Redux and application flow
 
