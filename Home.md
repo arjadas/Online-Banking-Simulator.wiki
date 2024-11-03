@@ -37,3 +37,6 @@ This application combines practical learning with a familiar banking experience,
 **Assumptions:**
 
 A few assumptions for this project can be found [here](https://github.com/arjadas/Online-Banking-Simulator/wiki/Assumptions-for-this-Project).
+
+
+**You can also view the app overview [here](https://github.com/arjadas/Online-Banking-Simulator/wiki/Walk%E2%80%90through).
