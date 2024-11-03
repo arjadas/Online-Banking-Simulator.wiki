@@ -9,7 +9,7 @@ Diagram made with Madge
 
 Our plan was originally to use Redux for state management client-side. When we switched frameworks to Remix, the need to use Redux was reduced. However, we found a neat way to utilize it effectively, by constructing a "TransactionFlow", demonstrated in a simplified diagram below. This special method allows us to use a global state to see the current transaction details and use buttons to navigate to the desired page and use the desired account from the AccountCard.
 
-![s](https://github.com/user-attachments/assets/6b05dc0c-b8be-41e0-9d39-490e5ded47b3)
+![mermaid-diagram-2024-11-03-214556](https://github.com/user-attachments/assets/8d7c54db-289c-48dd-adec-266663a87b42)
 Diagram made with Mermaid
 
 # Features we are proud of
