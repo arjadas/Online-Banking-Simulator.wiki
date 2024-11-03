@@ -30,15 +30,11 @@ The upcoming tab shows them details about any upcoming payments scheduled as rec
 
 **Cards:**
 Users can have a look at their cards and press on the 'show me' button to see the Expiry and CSC code. It is replicated just as real banking applications.
-![Cards](https://github.com/user-attachments/assets/73dca2d1-60c3-47eb-86e9-257d5300746c)
+![Cards](https://github.com/user-attachments/assets/1e4c83e9-a179-4deb-9525-709d66c5dfb0)
 
 
 **Settings:**
 Users will be able to change their name, request for resetting their password, adjust the font size and delete their account. 
-![Settings](https://github.com/user-attachments/assets/3365a934-36f0-4597-aa19-a919780f7111)
-
-
-**Settings page for admins:**
 Admins will be able to see this extra field at the end to go to the admin console. Admins will still need to login again for security reasons. This feature is implemented now for non-administrators so that our markers can see the feature.
 ![Settings-Admin](https://github.com/user-attachments/assets/66eb0890-ff36-4306-93b6-e6e857d3cac6)
 
