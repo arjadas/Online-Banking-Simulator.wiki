@@ -31,3 +31,9 @@ The interface is designed with simplicity in mind, with large, clear buttons, ea
 
 The aim is to provide an experience that mirrors real banking systems while maintaining a gentle learning curve, helping elderly users gain confidence in online banking.
 This application combines practical learning with a familiar banking experience, empowering users to navigate the world of online banking independently and with confidence.
+
+
+
+**Assumptions:**
+
+A few assumptions for this project can be found [here](https://github.com/arjadas/Online-Banking-Simulator/wiki/Assumptions-for-this-Project).
