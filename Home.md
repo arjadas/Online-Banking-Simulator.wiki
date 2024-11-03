@@ -25,6 +25,7 @@ The goal of this project is to develop a simple, intuitive, and user-friendly we
 - Settings Page: Includes options for users to change their name, reset their password, and manage other basic account settings, giving them a sense of control similar to real online banking systems.
 
 
+
 **User-Centric Design:**
 
 The interface is designed with simplicity in mind, with large, clear buttons, easy-to-read text, and an overall uncluttered layout to ensure it is accessible for users who may be less familiar with technology.
