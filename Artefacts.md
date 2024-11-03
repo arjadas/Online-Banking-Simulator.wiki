@@ -11,6 +11,7 @@
   - [Database Models](https://github.com/arjadas/Online-Banking-Simulator/wiki/Database-Models)
   - [Process Diagram](https://github.com/arjadas/Online-Banking-Simulator/wiki/Process-Diagram)
   - [Web Interface / UI](https://github.com/arjadas/Online-Banking-Simulator/wiki/Web-Interface---UI)
+  - [Codebase structure and Significant Features](https://github.com/arjadas/Online-Banking-Simulator/wiki/Codebase-Structure-and-Significant-Features)
 
 # Code
   - [Coding Conventions](https://github.com/arjadas/Online-Banking-Simulator/wiki/Coding-Conventions)
