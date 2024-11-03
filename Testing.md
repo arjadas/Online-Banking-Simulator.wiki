@@ -62,6 +62,9 @@ We have found that Vitest, not Jest, is the best approach for all-round testing 
 # User Interaction Testing
 With Cypress, we created a comprehensive simulation of user interactions within our Banking Simulator App to ensure each feature behaves as expected under various user conditions.
 
+Example test on login page:
+https://github.com/user-attachments/assets/3de700c5-46fa-458c-b865-4cf359544cd2
+
 - Login and authentication testing
   - Simulate users signing in with valid, invalid, and empty credentials.
   - Verify displayed error messages where applicable.
@@ -108,4 +111,7 @@ With Cypress, we created a comprehensive simulation of user interactions within 
   - Verify displayed errors where applicable.
   - Verify transaction on both sender's and recipient's account of the transaction.
   - Ensure users are able to navigate to all available tabs from the current page. 
+
+
+https://github.com/user-attachments/assets/3de700c5-46fa-458c-b865-4cf359544cd2
 
