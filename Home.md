@@ -1,5 +1,3 @@
-Welcome to the Online-Banking-Simulator wiki!
-
 # Project Overview
 
 **Learn To Bank**
