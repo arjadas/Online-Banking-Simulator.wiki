@@ -1,4 +1,4 @@
-Here are some of the tests we have thought of so far. In future, we aim to do more tests.
+Here are the summary of tests we have concluded.
 
 # Functional Testing
 
@@ -58,3 +58,54 @@ ______
 
 Update 28/10/2024:
 We have found that Vitest, not Jest, is the best approach for all-round testing for our framework, Remix + Cloudflare pages. We successfully implemented it for unit testing and found that our appropriately written tests have passed. We have also done rigorous UI testing to make sure all components render properly, are continuing to implement Storybook for more thorough UI testing. If this is not successful we will look into UI testing with Vitest or Cypress.
+
+# User Interaction Testing
+With Cypress, we created a comprehensive simulation of user interactions within our Banking Simulator App to ensure each feature behaves as expected under various user conditions.
+
+- Login and authentication testing
+  - Simulate users signing in with valid, invalid, and empty credentials.
+  - Verify displayed error messages where applicable.
+  - Ensure users who wants to create an account and those who forgot their passwords are able to do so in their respective pages.
+
+- Sign up and forgot password
+  - Simulate user sign up with valid, invalid, and empty inputs.
+  - Verify displayed error messages success alerts where applicable.
+  - Ensure users can return to sign in page.
+
+- Home
+  - Ensure all the details of the user accounts and credit amounts are displayed.
+  - Ensure users are able to navigate to all available tabs from the current page.
+
+- Transaction History
+  - Ensure all the details are present, including transaction summary and individual transaction details.
+  - Verify filter, search, and download PDF statement.
+  - Ensure users are able to navigate to all available tabs from the current page.
+
+- Upcoming payments
+  - Ensure all elements are present, including recurring payments, upcoming payments, and future one-off payments.
+  - Simulate users using the edit recurring transaction function.
+  - Ensure users are able to navigate to all available tabs from the current page.
+
+- Cards
+  - Ensure all details on each card is present for both credit and debit cards.
+  - Simulate users using the card carousel and hide/show button.
+  - Ensure users are able to navigate to all available tabs from the current page.
+
+- Settings
+  - Ensure all settings details are included, such as name, password, and text size change.
+  - Simulate users changing the settings and whether they are saved.
+  - Ensure users are able to navigate to all available tabs from the current page.
+
+- Pay: transfer between accounts
+  - Ensure all the required details and functions are present like payment scheduling, account selection, amount, and description.
+  - Simulate user creating valid and invalid internal transactions.
+  - Verify displayed errors where applicable.
+  - Ensure users are able to navigate to all available tabs from the current page.
+
+- Pay: external payments
+  - Ensure all the features and required functions are included, such as payment methods.
+  - Simulate user making valid and invalid external transactions.
+  - Verify displayed errors where applicable.
+  - Verify transaction on both sender's and recipient's account of the transaction.
+  - Ensure users are able to navigate to all available tabs from the current page. 
+
