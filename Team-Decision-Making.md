@@ -4,3 +4,4 @@ The development direction is decided during these meetings, based on [communicat
 
 The coding conventions we have decided to follow for this project can be found [here](https://github.com/arjadas/Online-Banking-Simulator/wiki/Coding-Conventions).
 
+We have also come up with a few assumptions with this project which can be found [here](https://github.com/arjadas/Online-Banking-Simulator/wiki/Assumptions-for-this-Project).
