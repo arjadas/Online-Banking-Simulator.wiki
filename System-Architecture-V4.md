@@ -6,7 +6,7 @@ Please see https://github.com/arjadas/Online-Banking-Simulator/wiki/Codebase-Str
 
 We implemented a cron job in a separate codebase to write all future transactions, recurring and one-off, and deployed it on Cloudflare Workers. It would have been preferable to implement the cron job in the main Remix codebase but it initially proved more challenging to do so, so in the interest of time we cloned a general purpose Cloudflare Worker template.
 
-We are continuing to use React, Jest (but now only for learn-to-bank-crons, now Vitest as of 29/10/2024), Storybook, Geist, Redux (although with a reduced reliance on it), Prisma, and Firebase Authentication.
+We are continuing to use React, Jest (but now only for learn-to-bank-cron, now Vitest as of 29/10/2024), Storybook, Geist, Redux (although with a reduced reliance on it), Prisma, and Firebase Authentication.
 
 See below for a system architecture diagram.
 
