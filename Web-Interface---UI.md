@@ -28,7 +28,7 @@ Although the Figma design was originally different, we made these improvements d
 
 Please follow this link [here](https://github.com/arjadas/Online-Banking-Simulator/wiki/Walk%E2%80%90through) to see our updated application as well as a walk-through of our application.
 
-Here are the design choices we have considered while developing the application:
+**Here are the design choices we have considered while developing the application:**
 
 - Soothing Visuals: The light sky-blue background is designed to be calming and visually pleasing for elderly users.
 
