@@ -3,6 +3,7 @@ Welcome to the Online-Banking-Simulator wiki!
 # Project Overview
 
 **Learn To Bank**
+
 **A Simple Online Banking Web Application for Elderly Users**
 
 The goal of this project is to develop a simple, intuitive, and user-friendly web application specifically designed for elderly users to learn about online banking. The application offers a realistic, hands-on experience, allowing users to practice and familiarize themselves with basic banking tasks in a safe and accessible environment.
