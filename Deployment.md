@@ -8,3 +8,5 @@ Our Prisma ORM is connected through an adapter to Cloudflare D1, a DaaS that is 
 [Click here to view our website](https://learn-to-bank.pages.dev/)
 
 [Click here to view our admin console](https://learn-to-bank-admin-console.pages.dev/)
+
+We would appreciate it if our web apps were assessed with a fresh user account.
